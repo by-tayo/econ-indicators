@@ -10,6 +10,23 @@ The dashboard has three parts:
 - **Yield spread:** the 10-year minus 3-month Treasury spread, with a zero line and recessions shaded.
 - **Latest readings:** the most recent value and the change over the past year for every indicator.
 
+## Future vision: The Living Economy
+
+The Living Economy is a proposed interactive 3D city for exploring how the US economy has changed over time. Players would move through the city, select a date, inspect buildings, and compare periods. This is a future direction, not a feature of the current Tableau dashboard.
+
+Each district would make a different set of indicators easier to explore:
+
+- **Housing district:** construction sites visualize housing starts, with the underlying reading and year-over-year change available on selection. Housing starts measure construction activity, not home prices or affordability; the sites would be illustrative rather than literal counts.
+- **Industrial and employment district:** factories represent industrial production, while workplaces introduce payrolls, unemployment, and jobless claims.
+- **Market square:** shops and a household-budget display introduce consumer prices and sentiment.
+- **Financial district:** a central bank and a visual bridge introduce the federal funds rate and the 10-year minus 3-month Treasury spread, including periods when the spread is negative.
+- **Output view:** a citywide display shows real GDP alongside the other indicators.
+
+A guided story mode could explore periods such as the 2008 recession and the 2020 shock. A separate sandbox could eventually let players experiment with hypothetical policies; simulated outcomes must be clearly distinguished from historical observations, not presented as forecasts or proven causal relationships.
+
+The first milestone would be a browser-based 3D neighborhood with a timeline and interactive housing and employment indicators, powered by the existing CSV files. Visualizations should show the actual values, units, observation dates, and FRED sources, account for differing release frequencies and missing readings, and make clear that the city is an interpretation of the data. The existing dashboard and pipeline would remain available.
+
+
 ## Headline numbers
 
 From the data pulled on 2026-10-30. Changes are over the past year.
