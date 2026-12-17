@@ -1,0 +1,32 @@
+name: world
+
+on:
+  push:
+    branches: [main]
+    paths: ["world/**", "export_world.py"]
+  pull_request:
+    paths: ["world/**", "export_world.py"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: world
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: world/package-lock.json
+      - run: npm ci
+      - name: Typecheck
+        run: npx tsc --noEmit
+      - name: Unit tests (data, story claims, store)
+        run: npm test
+      - name: Build
+        run: npx vite build

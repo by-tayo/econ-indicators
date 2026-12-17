@@ -54,7 +54,7 @@ These observations describe the past; they are not a forecast. Four NBER recessi
 
 1. **The yield spread was negative before the 2001 and 2008 recessions.** I measured it as the monthly average of the daily 10-year minus 3-month Treasury spread. It went below zero in Jul 2000 (the 2001 recession began 9 months later) and in Aug 2006 (the 2008 recession began 17 months later). The lead time varied a lot, so the signal says "a recession may be coming", not "when".
 
-2. **The pattern is not clean.** The 1990 recession is outside what this data can judge, because the series starts in Jan 1990. The 2020 recession followed a short inversion in 2019, but a pandemic shutdown is not something an interest-rate spread predicts. The deepest inversion in the data, from Nov 2022 to Dec 2024 (monthly average as low as -1.73 points), has not been followed by an NBER-dated recession as of the latest data. NBER announces recession dates with a long delay, so that question stays open.
+2. **The pattern is not clean.** The 1990 recession is outside what this data can judge, because the series starts in Jan 1990. The 2020 recession followed a short inversion in 2019, but a pandemic shutdown is not something an interest-rate spread predicts. The deepest inversion in the data (the monthly average was negative in 30 months between Nov 2022 and Aug 2025, as low as -1.73 points), has not been followed by an NBER-dated recession as of the latest data. NBER announces recession dates with a long delay, so that question stays open.
 
 3. **Unemployment keeps rising after a recession ends.** In three of the four recessions the unemployment rate peaked well after the recession's last month: about 15 months later in 1991 to 1992 (7.8%), about 19 months later in 2001 to 2003 (6.3%), and about 4 months later in 2009 (10.0%). In 2020 it peaked within the recession itself, at 14.8% in April. Unemployment is a lagging indicator.
 
@@ -144,7 +144,9 @@ pytest
 ## Project layout
 
 ```
-fetch_data.py        the pipeline
+fetch_data.py        the FRED pipeline
+fetch_markets.py     stocks, home prices and mortgage rates for the Time Machine (data/markets.csv)
+export_world.py      CSVs -> world/src/economy.json
 tests/               unit tests
 data/                CSV output used by the dashboard
 requirements.txt     dependencies
@@ -154,7 +156,7 @@ requirements.txt     dependencies
 
 ## Data and limits
 
-All data is public and comes from FRED (series IDs in the table above, recession flag from NBER USREC). Values are as published when the pipeline last ran (2026-10-30 for the numbers in this README). To refresh them, run `python fetch_data.py` again. FRED revises some series, so numbers can change slightly between runs. This is a portfolio project for learning and illustration, not investment advice.
+All data is public and comes from FRED (series IDs in the table above, recession flag from NBER USREC). Values are as published when the pipeline last ran (2026-10-30 for the numbers in this README). To refresh them, run `python fetch_data.py` again. FRED revises some series, so numbers can change slightly between runs. The Time Machine game also uses `data/markets.csv` (S&P 500 and 10-year yield from Robert Shiller's data, the S&P/Case-Shiller national home price index, and Freddie Mac's mortgage survey); see `data/MARKETS_SOURCES.md` for sources, checks and attribution. This is a portfolio project for learning and illustration, not investment advice.
 
 ## License
 
