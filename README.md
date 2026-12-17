@@ -20,7 +20,31 @@ The same data also powers a browser-based 3D city in [`world/`](world/). Scrub a
 
 ![Time Machine: a run starting in January 1995](world/docs/screenshots/time-machine-start-1995.jpg)
 
+![Time Machine event: "You have been laid off" in March 1995, with three choices and the real unemployment rate and benefit amount](world/docs/screenshots/time-machine-layoff-1995.jpg)
+
+![Time Machine annual review in December 1995: back at work, card debt paid off, with a choice between the standard raise and asking for more](world/docs/screenshots/time-machine-annual-review-1995.jpg)
+
 The city is an interpretation of the data, not a forecast and not a model of cause and effect. In the sandbox, every label says "hypothetical". The Time Machine's rules are game rules, each tagged in the code as real data or an assumption. Full details, controls, tests and limits are in [`world/README.md`](world/README.md). The Tableau dashboard and the pipeline are unchanged.
+
+### What has been built so far
+
+- **Data pipeline.** `fetch_data.py` pulls ten FRED series plus the NBER recession flag. `fetch_markets.py` builds monthly S&P 500, 10-year Treasury yield, home price and mortgage rate data from public sources and refuses to write a file with gaps or bad values. `export_world.py` turns the CSVs into the file the game loads. Sources, checks and caveats are in `data/MARKETS_SOURCES.md`.
+- **A 3D city from the data.** Ten indicators become buildings, crowds, a beacon and a bridge, with a timeline from 1990 to today. Four modes: Explore, Story (four guided episodes), Sandbox (hypothetical, labelled as such) and Time Machine. Optional generated sound, off by default.
+- **Time Machine.** A life simulation on the real economy: pick a start year from 1990 to 2008, live your money month by month, and get a scored review. Layoffs, medical bills and raises come from seeded dice, so the same seed gives the same events whatever you decide. A run is its seed plus your decisions, so a copied link replays to the identical result.
+- **Real markets and housing.** Stocks follow the S&P 500 with dividends, bonds lose value when yields rise, homes follow the Case-Shiller index, and mortgages use the real rate for the month you buy. Spot checks against FRED and a second source are recorded in the data notes.
+- **Honest by design.** Every number in the game is tagged as real data or as an assumption. Missing readings are shown as missing, never filled in. Hypothetical scenarios are labelled and are not forecasts.
+- **Balance work.** Measured across many seeds and start years, and documented in `world/docs/VISION.md`, including where it is still lopsided.
+- **Engineering quality.** Python and TypeScript tests (62 and 78 at the time of writing), type checking, and CI on every push. If WebGL is unavailable, the app falls back to an accessible table of the same readings. Heavy code loads on demand, graphics quality adapts to the device, and the production build runs from any folder.
+
+### How it fits together
+
+Python turns public data into CSVs, one more script packs them into a single JSON file, and the browser app reads that file. Nothing is fetched while you play, so every real-data number in the game can be traced back to a CSV row. Game rules are separate and are tagged as such in the code.
+
+![Architecture: FRED and market data flow through Python scripts into CSVs, then into one JSON file that the browser app (3D city, panels and Time Machine engine) reads](world/docs/architecture.png)
+
+- The Python side runs ahead of time. `export_world.py` builds the monthly grid with percentiles and a status for every reading (observed, averaged, held or missing).
+- In the browser, `data.ts` and `store.ts` hold the shared data and timeline state. The 3D scene and the panels both read from them.
+- The Time Machine engine in `life/` is plain TypeScript with no graphics code. A run is a seed plus a list of decisions, which is why it can be encoded in the URL and replayed to the same result.
 
 ## Headline numbers
 
@@ -152,6 +176,19 @@ requirements.txt     dependencies
 ## Data and limits
 
 All data is public and comes from FRED (series IDs in the table above, recession flag from NBER USREC). Values are as published when the pipeline last ran (2026-10-30 for the numbers in this README). To refresh them, run `python fetch_data.py` again. FRED revises some series, so numbers can change slightly between runs. The Time Machine game also uses `data/markets.csv` (S&P 500 and 10-year yield from Robert Shiller's data, the S&P/Case-Shiller national home price index, and Freddie Mac's mortgage survey); see `data/MARKETS_SOURCES.md` for sources, checks and attribution. This is a portfolio project for learning and illustration, not investment advice.
+
+## Roadmap
+
+These are planned, not built yet. The order is deliberate: get a playable build in front of people first, then improve it with what they tell me.
+
+1. **A public, playable build.** Publish the 3D world on GitHub Pages and put a "Play the game" link at the top of this README. The publish step needs one check first: the terms of use of each dataset (for example consumer sentiment and the Case-Shiller index) before the game is hosted publicly, with attribution kept on the page.
+2. **A polished Time Machine.** A short tutorial, a clear goal, useful feedback after each choice and a more satisfying ending. Then watch a few people play without instructions, and record what confused them and what I changed.
+3. **A browser-level test.** An automated test that starts a run, makes a choice and reaches the review screen, alongside the existing unit tests. Also document load time and frame rate on named devices.
+4. **A stronger research case.** Direct source links with dates and versions, a worked example of one calculation, and sensitivity tests that show how changing a game assumption changes outcomes. The documentation will also say plainly that revised historical data is not always what people knew at the time.
+5. **A write-up of one hard engineering decision.** Seeded, replayable runs: why the engine uses integer hashing and avoids floating-point functions that can differ between browsers, what that costs, and what the alternatives were. (The architecture diagram above is done.)
+6. **A case study.** The problem, my role, the tools, the challenges, the decisions, the results and what I would improve.
+
+Known gaps in the simulation itself are listed in [`world/docs/VISION.md`](world/docs/VISION.md): no taxes or fund fees, stock prices are monthly averages, owning a home has no tax break, and the lowest-paid starting job still favors the frugal plan.
 
 ## License
 
