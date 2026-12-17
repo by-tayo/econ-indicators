@@ -10,22 +10,17 @@ The dashboard has three parts:
 - **Yield spread:** the 10-year minus 3-month Treasury spread, with a zero line and recessions shaded.
 - **Latest readings:** the most recent value and the change over the past year for every indicator.
 
-## Future vision: The Living Economy
+## The Living Economy (3D world)
 
-The Living Economy is a proposed interactive 3D city for exploring how the US economy has changed over time. Players would move through the city, select a date, inspect buildings, and compare periods. This is a future direction, not a feature of the current Tableau dashboard.
+The same data also powers a browser-based 3D city in [`world/`](world/). Scrub a timeline from 1990 to today, take a guided story through four episodes, build a hypothetical city in the sandbox, or play the Time Machine. Click anything to see the real value, units, month and FRED source behind it.
 
-Each district would make a different set of indicators easier to explore:
+![Explore mode: the city in September 2026, with the federal funds rate open in the inspect panel](world/docs/screenshots/explore-sept-2026.jpg)
 
-- **Housing district:** construction sites visualize housing starts, with the underlying reading and year-over-year change available on selection. Housing starts measure construction activity, not home prices or affordability; the sites would be illustrative rather than literal counts.
-- **Industrial and employment district:** factories represent industrial production, while workplaces introduce payrolls, unemployment, and jobless claims.
-- **Market square:** shops and a household-budget display introduce consumer prices and sentiment.
-- **Financial district:** a central bank and a visual bridge introduce the federal funds rate and the 10-year minus 3-month Treasury spread, including periods when the spread is negative.
-- **Output view:** a citywide display shows real GDP alongside the other indicators.
+**Time Machine** is a life simulation. You are 22, pick a start year from 1990 to 2008, and live your money month by month through the real economy: layoffs, medical bills and raises on seeded dice, with stocks, bonds and home prices that follow real market data.
 
-A guided story mode could explore periods such as the 2008 recession and the 2020 shock. A separate sandbox could eventually let players experiment with hypothetical policies; simulated outcomes must be clearly distinguished from historical observations, not presented as forecasts or proven causal relationships.
+![Time Machine: a run starting in January 1995](world/docs/screenshots/time-machine-start-1995.jpg)
 
-The first milestone would be a browser-based 3D neighborhood with a timeline and interactive housing and employment indicators, powered by the existing CSV files. Visualizations should show the actual values, units, observation dates, and FRED sources, account for differing release frequencies and missing readings, and make clear that the city is an interpretation of the data. The existing dashboard and pipeline would remain available.
-
+The city is an interpretation of the data, not a forecast and not a model of cause and effect. In the sandbox, every label says "hypothetical". The Time Machine's rules are game rules, each tagged in the code as real data or an assumption. Full details, controls, tests and limits are in [`world/README.md`](world/README.md). The Tableau dashboard and the pipeline are unchanged.
 
 ## Headline numbers
 
