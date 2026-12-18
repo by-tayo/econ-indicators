@@ -8,7 +8,7 @@ export const clamp = (x: number, lo: number, hi: number) => Math.max(lo, Math.mi
 /** prices in month m relative to January 2024 */
 export const priceIndex = (e: Econ, m: number) => e.cpi(m) / e.cpi(e.refIndex);
 
-/** Price of the modest game home in month i: the January 2000 price scaled by the Case-Shiller index. */
+/** Price of the modest game home in month i: the January 2000 price scaled by the FHFA House Price Index. */
 export function homeValueAt(e: Econ, i: number): number {
   const mk = e.markets;
   if (!mk) return 0;

@@ -33,7 +33,7 @@ function run(s: Strat, y: number, arch: string, seed: number) {
 }
 it.skipIf(!process.env.BALANCE)("balance", () => {
   const out: string[] = [];
-  const bands: [string, number[]][] = [["all", START_YEARS], ["1990-94", [1990,1991,1992,1993,1994]], ["1995-99", [1995,1996,1997,1998,1999]], ["2000-04", [2000,2001,2002,2003,2004]], ["2005-08", [2005,2006,2007,2008]]];
+  const bands: [string, number[]][] = [["all", START_YEARS], ["1991-94", [1991,1992,1993,1994]], ["1995-99", [1995,1996,1997,1998,1999]], ["2000-04", [2000,2001,2002,2003,2004]], ["2005-08", [2005,2006,2007,2008]]];
   for (const arch of Object.keys(ARCHETYPES)) {
     out.push(`== ${arch}`);
     for (const [bn, ys] of bands) {

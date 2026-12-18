@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { DRIVES_FROM_YOY, findAnalogs, formatValue, lastIndex, monthIndex, quantileRaw, readAt, readDriver, world } from "../src/data";
+import { DRIVES_FROM_YOY, findAnalogs, formatDriver, formatValue, lastIndex, monthIndex, quantileRaw, readAt, readDriver, world } from "../src/data";
 
 const IDS = Object.keys(world.series);
 
@@ -94,5 +94,18 @@ describe("formatting", () => {
     expect(formatValue("ICSA", 201_000)).toBe("201K claims / week");
     expect(formatValue("T10Y3M", -1.73)).toBe("-1.73 pts");
     expect(formatValue("UNRATE", null)).toBe("No reading");
+  });
+});
+
+describe("the two series drawn from their year-over-year rate", () => {
+  it("are CPI and consumer spending, each worded for what it is", () => {
+    expect([...DRIVES_FROM_YOY].sort()).toEqual(["CPIAUCSL", "PCE"]);
+    expect(formatDriver("CPIAUCSL", 2.34)).toBe("2.3% inflation");
+    expect(formatDriver("PCE", 6.49)).toBe("6.5% spending growth");
+    expect(formatValue("PCE", 22498.3)).toBe("22.5 trillion $ / yr");
+  });
+  it("PCE has a reading for every month the data covers up to the latest complete month", () => {
+    const v = world.series.PCE.value;
+    for (let i = 0; i <= lastIndex; i++) expect(v[i]).not.toBeNull();
   });
 });

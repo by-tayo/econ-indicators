@@ -95,7 +95,7 @@ export default function App() {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  // ambient sound: mood follows sentiment, rain follows the recession weather
+  // ambient sound: mood follows consumer spending growth, rain follows the recession weather
   useEffect(() => {
     if (!sound) {
       stopAudio();
@@ -104,7 +104,7 @@ export default function App() {
     startAudio();
     const id = window.setInterval(() => {
       const st = useStore.getState();
-      const sentiment = st.mode === "sandbox" ? (st.dials.UMCSENT ?? 0.5) : readDriver("UMCSENT", Math.floor(st.t)).pct;
+      const sentiment = st.mode === "sandbox" ? (st.dials.PCE ?? 0.5) : readDriver("PCE", Math.floor(st.t)).pct;
       updateAudio(sentiment, gloom.value);
     }, 400);
     return () => window.clearInterval(id);

@@ -48,8 +48,12 @@ export const world = raw as unknown as World;
 export const lastIndex = Math.max(1, world.months.indexOf(world.meta.latest_complete_month));
 export const monthIndex = (iso: string) => world.months.indexOf(iso.length === 7 ? `${iso}-01` : iso);
 
-/** CPI's level only rises, so the city is driven by its year-over-year rate instead. */
-export const DRIVES_FROM_YOY = new Set(["CPIAUCSL"]);
+/** CPI and consumer spending are in current dollars and mostly rise, so the city is driven by their year-over-year rate instead. */
+export const DRIVES_FROM_YOY = new Set(["CPIAUCSL", "PCE"]);
+
+/** What the year-over-year rate is called on screen, and what the level beneath it is called. */
+export const RATE_NAME: Record<string, string> = { CPIAUCSL: "inflation", PCE: "spending growth" };
+export const LEVEL_NAME: Record<string, string> = { CPIAUCSL: "Price level", PCE: "Spending level" };
 
 export interface Reading {
   value: number | null;
@@ -185,8 +189,8 @@ export function formatValue(id: string, v: number | null): string {
       return `${(v / 1000).toFixed(1)} trillion chained $`;
     case "INDPRO":
       return `index ${v.toFixed(1)}`;
-    case "UMCSENT":
-      return `${v.toFixed(1)} (index)`;
+    case "PCE":
+      return `${(v / 1000).toFixed(1)} trillion $ / yr`;
     case "CPIAUCSL":
       return `index ${v.toFixed(1)}`;
     default:
@@ -196,7 +200,7 @@ export function formatValue(id: string, v: number | null): string {
 
 /** The number the city is drawing, as a label. For CPI that is the inflation rate. */
 export function formatDriver(id: string, raw: number): string {
-  return DRIVES_FROM_YOY.has(id) ? `${raw.toFixed(1)}% inflation` : formatValue(id, raw);
+  return DRIVES_FROM_YOY.has(id) ? `${raw.toFixed(1)}% ${RATE_NAME[id] ?? "growth"}` : formatValue(id, raw);
 }
 
 export function formatYoy(kind: "level" | "rate", y: number | null): string {

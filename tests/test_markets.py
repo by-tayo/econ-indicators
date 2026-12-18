@@ -16,11 +16,15 @@ SHILLER = """Date,SP500,Dividend,Earnings,Consumer Price Index,Long Interest Rat
 1990-03-01,338.47,11.3,22,129,8.59,1
 1990-04-01,338.18,11.4,22,129,8.79,1
 """
-HOMES = """Date,National-US,National-US-SA
-1990-01-01,76.9,76.527
-1990-02-01,76.8,76.587
-1990-03-01,77.0,76.8
-1990-04-01,77.3,77.1
+# shaped like FHFA's hpi_master.csv: many indexes in one file, only one of which the game uses
+HOMES = """hpi_type,hpi_flavor,frequency,level,place_name,place_id,yr,period,index_nsa,index_sa,rstderr,note
+traditional,purchase-only,monthly,USA or Census Division,United States,USA,1990,1,99.0,100.0,,
+traditional,purchase-only,monthly,USA or Census Division,United States,USA,1990,2,99.5,100.41,,
+traditional,purchase-only,monthly,USA or Census Division,United States,USA,1990,3,101.0,100.9,,
+traditional,purchase-only,monthly,USA or Census Division,United States,USA,1990,4,102.0,101.2,,
+traditional,purchase-only,monthly,USA or Census Division,Pacific Division,DV_PAC,1990,1,55.5,55.5,,
+traditional,all-transactions,quarterly,USA or Census Division,United States,USA,1990,1,77.7,,,
+traditional,purchase-only,quarterly,State,Texas,TX,1990,1,88.8,88.8,,
 """
 MORTGAGE = """date,rate_30y_fixed,points_30y_fixed
 1990-01-05,9.9,
@@ -41,7 +45,7 @@ def test_parsers_make_month_indexed_numeric_frames():
     s, h, m = frames()
     assert s.loc["1990-01-01", "sp_price"] == 339.97
     assert s.loc["1990-01-01", "gs10"] == 8.21
-    assert h.loc["1990-03-01", "home_index"] == 76.8  # the seasonally adjusted column
+    assert h.loc["1990-03-01", "home_index"] == 100.9  # the seasonally adjusted column
     assert m.loc["1990-01-01", "mortgage30"] == pytest.approx((9.9 + 9.88) / 2)
     assert m.loc["1990-02-01", "mortgage30"] == pytest.approx(10.2)
 
@@ -64,6 +68,18 @@ def test_a_gap_in_the_middle_is_an_error_not_a_guess():
     s.loc["1990-02-01", "sp_price"] = float("nan")
     with pytest.raises(fm.MarketsError, match="sp_price has no value for 1990-02"):
         fm.build(s, h, m, start="1990-01")
+
+
+def test_homes_keeps_only_the_national_monthly_purchase_only_index():
+    _, h, _ = frames()
+    assert len(h) == 4  # not the division, the quarterly all-transactions or the state rows
+    assert h.index[0] == pd.Timestamp("1990-01-01") and h.index.is_monotonic_increasing
+
+
+def test_homes_without_the_national_index_is_an_error():
+    only_states = "hpi_type,hpi_flavor,frequency,level,place_name,place_id,yr,period,index_nsa,index_sa\ntraditional,purchase-only,monthly,State,Texas,TX,1990,1,1,1\n"
+    with pytest.raises(fm.MarketsError, match="no national monthly purchase-only index"):
+        fm.parse_homes(only_states)
 
 
 def test_a_missing_column_gives_a_friendly_error():
@@ -109,32 +125,41 @@ def real():
 
 
 def test_real_file_is_complete_and_continuous(real):
-    assert real.index[0] == pd.Timestamp("1990-01-01")
+    assert real.index[0] == pd.Timestamp("1991-01-01")  # FHFA's monthly index begins in January 1991
     assert len(real) == len(pd.date_range(real.index[0], real.index[-1], freq="MS"))
     assert not real.isna().any().any()
 
 
-@pytest.mark.parametrize("month,price", [("1990-01-01", 339.97), ("2007-10-01", 1539.66), ("2009-03-01", 757.13), ("2020-03-01", 2652.39)])
+@pytest.mark.parametrize("month,price", [("2007-10-01", 1539.66), ("2009-03-01", 757.13), ("2020-03-01", 2652.39)])
 def test_stock_prices_match_an_independent_monthly_table(real, month, price):
     assert real.loc[month, "sp_price"] == pytest.approx(price, abs=0.01)
 
 
-@pytest.mark.parametrize("month,value", [("2006-07-01", 184.608), ("2007-02-01", 182.469), ("2012-02-01", 133.987), ("2020-02-01", 213.175), ("2022-06-01", 308.055), ("2026-09-01", 335.754)])
-def test_home_index_matches_the_published_series(real, month, value):
-    assert real.loc[month, "home_index"] == pytest.approx(value, abs=0.001)
+def test_home_index_is_based_on_january_1991(real):
+    assert real.loc["1991-01-01", "home_index"] == 100.0  # FHFA: seasonally adjusted, January 1991 = 100
+
+
+@pytest.mark.parametrize("month,prior,change,kind", [
+    ("2026-07-01", "2025-07-01", 2.6, "year"),   # FHFA's September 2026 report: up 2.6 percent from July 2025
+    ("2026-08-01", "2025-08-01", 2.4, "year"),   # FHFA's October 2026 release: up 2.4 percent from last year
+    ("2026-07-01", "2026-06-01", 0.3, "month"),  # FHFA: house prices up 0.3 percent in July
+    ("2026-09-01", "2026-08-01", 0.0, "month"),  # FHFA: September unchanged from August
+])
+def test_home_index_changes_match_fhfa_releases(real, month, prior, change, kind):
+    got = (real.loc[month, "home_index"] / real.loc[prior, "home_index"] - 1) * 100
+    assert round(got, 1) == pytest.approx(change, abs=0.05), f"{kind}-over-{kind} change was {got:.2f}%"
 
 
 def test_home_price_history_has_the_known_shape(real):
     h = real["home_index"]
     peak = h["2000":"2010"].idxmax()
     trough = h[peak:"2016"].idxmin()
-    assert peak.year in (2006, 2007) and trough.year == 2012
-    assert -0.30 < h[trough] / h[peak] - 1 < -0.20  # the housing bust: roughly a quarter of value
+    assert peak.year in (2006, 2007) and trough.year in (2011, 2012)
+    assert -0.25 < h[trough] / h[peak] - 1 < -0.17  # the housing bust: FHFA's purchase-only index fell about a fifth
 
 
 def test_mortgage_and_treasury_levels_are_plausible(real):
-    assert real.loc["1990-01-01", "gs10"] == pytest.approx(8.21)
     assert real.loc["2009-03-01", "gs10"] == pytest.approx(2.82)
-    assert 9.5 < real.loc["1990-01-01", "mortgage30"] < 10.3
-    assert real["mortgage30"].min() < 3.5 and real["mortgage30"].max() < 11  # 2021 low, 1990 high
+    assert 9.2 < real.loc["1991-01-01", "mortgage30"] < 10.0
+    assert real["mortgage30"].min() < 3.5 and real["mortgage30"].max() < 11  # 2021 low, early-1990s high
     assert (real["mortgage30"] > real["gs10"] - 0.5).all()  # mortgages never price far below the 10-year

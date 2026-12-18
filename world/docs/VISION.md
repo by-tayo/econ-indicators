@@ -2,7 +2,7 @@
 
 ## One sentence
 
-You are 22. Pick a year between 1990 and 2008, and live your money forward month by month through the **real** US economy and markets (stocks, bonds, home prices and mortgage rates), then see what the economy did to you and what a calm default plan would have done instead.
+You are 22. Pick a year between 1991 and 2008, and live your money forward month by month through the **real** US economy and markets (stocks, bonds, home prices and mortgage rates), then see what the economy did to you and what a calm default plan would have done instead.
 
 ## Why it exists
 
@@ -28,7 +28,7 @@ Set up your life (start year, starting situation, seed) -> time runs monthly -> 
 | Cash savings yield and card/loan rates | Federal funds rate (FEDFUNDS) |
 | Stocks (price and dividends) | S&P 500 and dividends, Robert Shiller's monthly data (`data/markets.csv`) |
 | Bonds (yield and price swings) | 10-year Treasury yield, same file. Price moves about 7% per point of yield |
-| Home prices | S&P/Case-Shiller U.S. National Index, seasonally adjusted |
+| Home prices | FHFA House Price Index, U.S., monthly, purchase-only, seasonally adjusted (U.S. government data; starts January 1991) |
 | Mortgage rate | Freddie Mac 30-year fixed average, by month |
 | Chance of being laid off | Unemployment rate (UNRATE) and jobless claims (ICSA) |
 | How long a job search takes | Unemployment rate |
@@ -56,9 +56,9 @@ The aim is that no plan wins everywhere. `BALANCE=1 npx vitest run tests/balance
 
 - **Health-care starter (higher pay):** a standard lifestyle saving 10% into stocks and bonds averages about 90, a little ahead of the frugal plans at about 88.
 - **Office starter:** frugal plans average about 87 to 88 and the standard plan about 83, a modest edge for frugal.
-- **Trades starter (lowest pay):** frugal plans average about 87 against about 68 for standard. Pay is tight, so frugal still wins by a lot. This is the "frugal dominates" flaw only partly fixed: for low pay the rules still reward it heavily.
-- **Comfortable** is viable but costs points (about 64 to 83), and on trades pay about one run in ten ends in bankruptcy.
-- **Buying a home** never beat the same plan without a home on average (standard plan: 67, 74 and 81 with a home against 68, 83 and 90 without). Timing decides it: buying near the 2006 top left people underwater after 2012.
+- **Trades starter (lowest pay):** frugal plans average about 87 against about 69 for standard. Pay is tight, so frugal still wins by a lot. This is the "frugal dominates" flaw only partly fixed: for low pay the rules still reward it heavily.
+- **Comfortable** is viable but costs points: about 65 on office pay and 81 to 84 on health-care pay, but only 38 to 45 on trades pay, where about one run in ten ends in bankruptcy.
+- **Buying a home** never beat the same plan without a home on average (standard plan: 66, 73 and 81 with a home against 69, 83 and 90 without). Timing decides it: in FHFA's index, a home bought near the 2006 top was worth about a fifth less by 2012, which is twice the 10% down payment.
 
 These numbers come from the game's own rules and will move if the rules change.
 

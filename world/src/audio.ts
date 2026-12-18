@@ -1,4 +1,4 @@
-// Optional ambient sound, off by default. Mood follows consumer sentiment; rain follows recession weather.
+// Optional ambient sound, off by default. Mood follows consumer spending growth; rain follows recession weather.
 // Everything is generated in the browser with the Web Audio API. There are no audio files.
 
 let ctx: AudioContext | null = null;

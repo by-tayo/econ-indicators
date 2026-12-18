@@ -9,7 +9,7 @@ export interface Markets {
   div(i: number): number;
   /** 10-year Treasury yield, percent */
   gs10(i: number): number;
-  /** Case-Shiller national home price index, seasonally adjusted */
+  /** FHFA national House Price Index (purchase-only), seasonally adjusted */
   home(i: number): number;
   /** 30-year fixed mortgage rate, percent */
   mortgage(i: number): number;

@@ -73,7 +73,7 @@ function Thermometer({ live }: { live: MutableRefObject<Live> }) {
   );
 }
 
-/** Shoppers circling the square. More of them, and faster, when consumer sentiment ranks higher. */
+/** Shoppers circling the square. More of them, and faster, when consumer spending growth ranks higher. */
 function Crowd({ live }: { live: MutableRefObject<Live> }) {
   const mesh = useRef<THREE.InstancedMesh>(null);
   const dummy = useMemo(() => new THREE.Object3D(), []);
@@ -104,10 +104,10 @@ function Crowd({ live }: { live: MutableRefObject<Live> }) {
   );
 }
 
-/** Market square: price boards and a thermometer follow inflation (CPI); awnings and the crowd follow sentiment. */
+/** Market square: price boards and a thermometer follow inflation (CPI); awnings and the crowd follow consumer spending growth (PCE). */
 export function Market() {
   const cpi = useLive("CPIAUCSL");
-  const sentiment = useLive("UMCSENT");
+  const sentiment = useLive("PCE");
   const select = useStore((s) => s.select);
   const pick = (id: string) => (e: { stopPropagation: () => void }) => {
     e.stopPropagation();
@@ -132,9 +132,9 @@ export function Market() {
       <group onClick={pick("CPIAUCSL")} {...hover}>
         <Thermometer live={cpi} />
       </group>
-      <group onClick={pick("UMCSENT")} {...hover}>
+      <group onClick={pick("PCE")} {...hover}>
         <Crowd live={sentiment} />
-        <Tag id="UMCSENT" title="Consumer sentiment" position={[0, 2.2, 5.2]} />
+        <Tag id="PCE" title="Consumer spending" position={[0, 2.2, 5.2]} />
       </group>
     </group>
   );

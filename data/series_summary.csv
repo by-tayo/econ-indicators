@@ -8,4 +8,4 @@ INDPRO,Industrial production,Output,index,Monthly,2026-09-01,103.9506,103.2664,1
 FEDFUNDS,Federal funds rate,Rates,%,Monthly,2026-09-01,3.75,3.63,4.22,-0.47,percentage points,1990-01-01,441,2026-10-30
 T10Y3M,10-year minus 3-month Treasury,Rates,percentage points,Daily,2026-10-29,0.8,0.87,0.15,0.65,percentage points,1990-01-02,9213,2026-10-30
 HOUST,Housing starts,Housing,"thousands of units, annual rate",Monthly,2026-09-01,1221.0,1288.0,1319.0,-7.4299,% change,1990-01-01,441,2026-10-30
-UMCSENT,Consumer sentiment,Sentiment,"index, 1966 Q1 = 100",Monthly,2026-09-01,48.1,51.7,55.1,-12.7042,% change,1990-01-01,441,2026-10-30
+PCE,Consumer spending (PCE),Spending,"billions of dollars, annual rate",Monthly,2026-09-01,22498.3,22361.2,21126.5,6.4933,% change,1990-01-01,441,2026-12-17

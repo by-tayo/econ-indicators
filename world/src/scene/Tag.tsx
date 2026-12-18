@@ -1,5 +1,5 @@
 import { Html } from "@react-three/drei";
-import { DRIVES_FROM_YOY, formatDriver, formatValue, monthLabel, quantileRaw, readAt } from "../data";
+import { DRIVES_FROM_YOY, formatDriver, formatValue, monthLabel, quantileRaw, RATE_NAME, readAt } from "../data";
 import { useStore } from "../store";
 
 /** Floating label: what this object is, and its actual reading for the month on screen. */
@@ -28,7 +28,7 @@ export function Tag({ id, title, position }: { id: string; title: string; positi
       text = "No year-over-year reading";
     } else {
       ghost = false;
-      text = `${r.yoy.toFixed(1)}% inflation vs a year earlier`;
+      text = `${r.yoy.toFixed(1)}% ${RATE_NAME[id] ?? "growth"} vs a year earlier`;
     }
   }
   return (

@@ -1,4 +1,4 @@
-import { DRIVES_FROM_YOY, formatValue, formatYoy, monthLabel, readAt, STATUS_TEXT, world } from "../data";
+import { DRIVES_FROM_YOY, formatValue, formatYoy, LEVEL_NAME, monthLabel, RATE_NAME, readAt, STATUS_TEXT, world } from "../data";
 import { INDICATORS, INFO } from "../config";
 import { useStore } from "../store";
 import { Sparkline } from "./Sparkline";
@@ -58,9 +58,9 @@ export function Inspect() {
         </button>
       </div>
       <div className={`big${r.ghost ? " ghost" : ""}`}>
-        {inflation ? (r.yoy === null ? "No reading" : `${r.yoy.toFixed(1)}% inflation`) : formatValue(selected, r.value)}
+        {inflation ? (r.yoy === null ? "No reading" : `${r.yoy.toFixed(1)}% ${RATE_NAME[selected] ?? "growth"}`) : formatValue(selected, r.value)}
       </div>
-      {inflation && !r.ghost && <div className="muted small">Price level: {formatValue(selected, r.value)}</div>}
+      {inflation && !r.ghost && <div className="muted small">{LEVEL_NAME[selected] ?? "Level"}: {formatValue(selected, r.value)}</div>}
       <div className="muted">{monthLabel(world.months[i])}</div>
       {r.ghost && r.asOf && (
         <p className="warn">

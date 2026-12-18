@@ -29,7 +29,7 @@ export function ModeBar() {
       <button className={`seg${dataView ? " on" : ""}`} aria-pressed={dataView} onClick={() => setDataView(!dataView)} title="The same readings as a plain table">
         Data
       </button>
-      <button className={`seg${sound ? " on" : ""}`} aria-pressed={sound} onClick={() => setSound(!sound)} title="Ambient sound follows sentiment and rain. Off by default.">
+      <button className={`seg${sound ? " on" : ""}`} aria-pressed={sound} onClick={() => setSound(!sound)} title="Ambient sound follows consumer spending growth and rain. Off by default.">
         {sound ? "Sound on" : "Sound off"}
       </button>
     </div>

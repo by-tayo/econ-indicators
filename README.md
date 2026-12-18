@@ -4,6 +4,8 @@ A small data pipeline and a public dashboard that track ten US economic indicato
 
 **Live dashboard:** https://public.tableau.com/app/profile/tania.ortiz/viz/USEconomicIndicatorsDashboard/USEconomicIndicators
 
+*The dashboard was built from the earlier data set. It may still show consumer sentiment until it is refreshed from the current CSVs, which now carry consumer spending (PCE) in its place.*
+
 The dashboard has three parts:
 
 - **Trend:** one indicator over time with recessions shaded. A dropdown switches between all ten.
@@ -16,7 +18,7 @@ The same data also powers a browser-based 3D city in [`world/`](world/). Scrub a
 
 ![Explore mode: the city in September 2026, with the federal funds rate open in the inspect panel](world/docs/screenshots/explore-sept-2026.jpg)
 
-**Time Machine** is a life simulation. You are 22, pick a start year from 1990 to 2008, and live your money month by month through the real economy: layoffs, medical bills and raises on seeded dice, with stocks, bonds and home prices that follow real market data.
+**Time Machine** is a life simulation. You are 22, pick a start year from 1991 to 2008, and live your money month by month through the real economy: layoffs, medical bills and raises on seeded dice, with stocks, bonds and home prices that follow real market data.
 
 ![Time Machine: a run starting in January 1995](world/docs/screenshots/time-machine-start-1995.jpg)
 
@@ -28,13 +30,13 @@ The city is an interpretation of the data, not a forecast and not a model of cau
 
 ### What has been built so far
 
-- **Data pipeline.** `fetch_data.py` pulls ten FRED series plus the NBER recession flag. `fetch_markets.py` builds monthly S&P 500, 10-year Treasury yield, home price and mortgage rate data from public sources and refuses to write a file with gaps or bad values. `export_world.py` turns the CSVs into the file the game loads. Sources, checks and caveats are in `data/MARKETS_SOURCES.md`.
+- **Data pipeline.** `fetch_data.py` pulls ten FRED series plus the NBER recession flag. Two series that need the publisher's permission to redistribute (consumer sentiment and the Case-Shiller home price index) were replaced with U.S. government data (consumer spending and the FHFA House Price Index). `fetch_markets.py` builds monthly S&P 500, 10-year Treasury yield, home price and mortgage rate data from public sources and refuses to write a file with gaps or bad values. `export_world.py` turns the CSVs into the file the game loads. Sources, checks and caveats are in `data/MARKETS_SOURCES.md`.
 - **A 3D city from the data.** Ten indicators become buildings, crowds, a beacon and a bridge, with a timeline from 1990 to today. Four modes: Explore, Story (four guided episodes), Sandbox (hypothetical, labelled as such) and Time Machine. Optional generated sound, off by default.
-- **Time Machine.** A life simulation on the real economy: pick a start year from 1990 to 2008, live your money month by month, and get a scored review. Layoffs, medical bills and raises come from seeded dice, so the same seed gives the same events whatever you decide. A run is its seed plus your decisions, so a copied link replays to the identical result.
-- **Real markets and housing.** Stocks follow the S&P 500 with dividends, bonds lose value when yields rise, homes follow the Case-Shiller index, and mortgages use the real rate for the month you buy. Spot checks against FRED and a second source are recorded in the data notes.
+- **Time Machine.** A life simulation on the real economy: pick a start year from 1991 to 2008, live your money month by month, and get a scored review. Layoffs, medical bills and raises come from seeded dice, so the same seed gives the same events whatever you decide. A run is its seed plus your decisions, so a copied link replays to the identical result.
+- **Real markets and housing.** Stocks follow the S&P 500 with dividends, bonds lose value when yields rise, homes follow the FHFA House Price Index, and mortgages use the real rate for the month you buy. Spot checks against FRED and a second source are recorded in the data notes.
 - **Honest by design.** Every number in the game is tagged as real data or as an assumption. Missing readings are shown as missing, never filled in. Hypothetical scenarios are labelled and are not forecasts.
 - **Balance work.** Measured across many seeds and start years, and documented in `world/docs/VISION.md`, including where it is still lopsided.
-- **Engineering quality.** Python and TypeScript tests (62 and 78 at the time of writing), type checking, and CI on every push. If WebGL is unavailable, the app falls back to an accessible table of the same readings. Heavy code loads on demand, graphics quality adapts to the device, and the production build runs from any folder.
+- **Engineering quality.** Python and TypeScript tests (62 and 80 at the time of writing), type checking, and CI on every push. If WebGL is unavailable, the app falls back to an accessible table of the same readings. Heavy code loads on demand, graphics quality adapts to the device, and the production build runs from any folder.
 
 ### How it fits together
 
@@ -52,7 +54,7 @@ From the data pulled on 2026-10-30. Changes are over the past year.
 
 | Indicator | Latest | Change |
 |---|---|---|
-| Consumer sentiment | 48.1 | -12.7% |
+| Consumer spending (PCE), $ billions a year | 22,498.3 | +6.49% |
 | Consumer prices (CPI) | 336.298 | +3.72% |
 | Real GDP | 24,611.077 | +2.07% |
 | Industrial production | 103.9506 | +2.25% |
@@ -64,7 +66,7 @@ From the data pulled on 2026-10-30. Changes are over the past year.
 | 10-year minus 3-month spread | +0.8 | +0.65 points |
 
 - Output is growing (GDP +2.07%, industrial production +2.25%) while payroll growth is close to flat (+0.31%).
-- Consumer sentiment is at 48.1, down 12.7% from a year earlier.
+- Consumer spending is running at $22.5 trillion a year in current dollars, up 6.49% from a year earlier. That is nominal, so part of it is higher prices.
 - The yield spread is positive again after the deepest inversion in the data (see below).
 
 ## What the data shows
@@ -104,7 +106,7 @@ These observations describe the past; they are not a forecast. Four NBER recessi
 | FEDFUNDS | Federal funds rate | Rates |
 | T10Y3M | 10-year minus 3-month Treasury | Rates |
 | HOUST | Housing starts | Housing |
-| UMCSENT | Consumer sentiment | Sentiment |
+| PCE | Consumer spending (PCE) | Spending |
 
 ### How the numbers are calculated
 
@@ -175,13 +177,13 @@ requirements.txt     dependencies
 
 ## Data and limits
 
-All data is public and comes from FRED (series IDs in the table above, recession flag from NBER USREC). Values are as published when the pipeline last ran (2026-10-30 for the numbers in this README). To refresh them, run `python fetch_data.py` again. FRED revises some series, so numbers can change slightly between runs. The Time Machine game also uses `data/markets.csv` (S&P 500 and 10-year yield from Robert Shiller's data, the S&P/Case-Shiller national home price index, and Freddie Mac's mortgage survey); see `data/MARKETS_SOURCES.md` for sources, checks and attribution. This is a portfolio project for learning and illustration, not investment advice.
+All data is public and comes from FRED (series IDs in the table above, recession flag from NBER USREC). Values are as published when the pipeline last ran (2026-10-30 for the numbers in this README). To refresh them, run `python fetch_data.py` again. FRED revises some series, so numbers can change slightly between runs. The Time Machine game also uses `data/markets.csv` (S&P 500 and 10-year yield from Robert Shiller's data, the FHFA House Price Index, and Freddie Mac's mortgage survey); see `data/MARKETS_SOURCES.md` for sources, checks and attribution. The FRED series come from U.S. government agencies. FRED tags the ones checked so far (unemployment rate, payrolls, CPI, real GDP, consumer spending) "Public Domain: Citation Requested", and tags the recession flag "Copyrighted: citation required". Credit goes to FRED and each publisher; Shiller and Freddie Mac ask for attribution. This is a portfolio project for learning and illustration, not investment advice.
 
 ## Roadmap
 
 These are planned, not built yet. The order is deliberate: get a playable build in front of people first, then improve it with what they tell me.
 
-1. **A public, playable build.** Publish the 3D world on GitHub Pages and put a "Play the game" link at the top of this README. The publish step needs one check first: the terms of use of each dataset (for example consumer sentiment and the Case-Shiller index) before the game is hosted publicly, with attribution kept on the page.
+1. **A public, playable build (on hold).** Publish the 3D world on GitHub Pages and put a "Play the game" link at the top of this README. The two copyrighted series have already been replaced. Before hosting, finish the terms check on the remaining series (jobless claims, industrial production, federal funds rate, yield spread and housing starts) and keep credit lines on the page.
 2. **A polished Time Machine.** A short tutorial, a clear goal, useful feedback after each choice and a more satisfying ending. Then watch a few people play without instructions, and record what confused them and what I changed.
 3. **A browser-level test.** An automated test that starts a run, makes a choice and reaches the review screen, alongside the existing unit tests. Also document load time and frame rate on named devices.
 4. **A stronger research case.** Direct source links with dates and versions, a worked example of one calculation, and sensitivity tests that show how changing a game assumption changes outcomes. The documentation will also say plainly that revised historical data is not always what people knew at the time.

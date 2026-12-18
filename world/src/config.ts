@@ -41,9 +41,10 @@ export const INDICATORS: IndicatorInfo[] = [
     caveat: "The city is drawing the rate of change. The index level is shown below the headline number.",
   },
   {
-    id: "UMCSENT",
+    id: "PCE",
     district: "Market square",
-    shows: "Awnings brighten and more shoppers walk, faster, when consumer sentiment is high. In low months the square is grey and quiet.",
+    shows: "Awnings brighten and more shoppers walk, faster, when consumer spending is growing quickly compared with 1990 to today. When spending growth is slow the square is grey and quiet. The city draws the year-over-year growth rate, not the level, which mostly rises.",
+    caveat: "Spending is in current dollars, so part of its growth is higher prices, not more goods bought. The first year of the data has no year-over-year rate, so the square is quiet through 1990.",
   },
   {
     id: "FEDFUNDS",

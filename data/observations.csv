@@ -13924,444 +13924,444 @@ date,series_id,label,group,value,yoy,recession
 2026-07-01,HOUST,Housing starts,Housing,1369.0,-4.3994,0
 2026-08-01,HOUST,Housing starts,Housing,1288.0,-0.2324,0
 2026-09-01,HOUST,Housing starts,Housing,1221.0,-7.4299,0
-1990-01-01,UMCSENT,Consumer sentiment,Sentiment,93.0,,0
-1990-02-01,UMCSENT,Consumer sentiment,Sentiment,89.5,,0
-1990-03-01,UMCSENT,Consumer sentiment,Sentiment,91.3,,0
-1990-04-01,UMCSENT,Consumer sentiment,Sentiment,93.9,,0
-1990-05-01,UMCSENT,Consumer sentiment,Sentiment,90.6,,0
-1990-06-01,UMCSENT,Consumer sentiment,Sentiment,88.3,,0
-1990-07-01,UMCSENT,Consumer sentiment,Sentiment,88.2,,0
-1990-08-01,UMCSENT,Consumer sentiment,Sentiment,76.4,,1
-1990-09-01,UMCSENT,Consumer sentiment,Sentiment,72.8,,1
-1990-10-01,UMCSENT,Consumer sentiment,Sentiment,63.9,,1
-1990-11-01,UMCSENT,Consumer sentiment,Sentiment,66.0,,1
-1990-12-01,UMCSENT,Consumer sentiment,Sentiment,65.5,,1
-1991-01-01,UMCSENT,Consumer sentiment,Sentiment,66.8,-28.172,1
-1991-02-01,UMCSENT,Consumer sentiment,Sentiment,70.4,-21.3408,1
-1991-03-01,UMCSENT,Consumer sentiment,Sentiment,87.7,-3.943,1
-1991-04-01,UMCSENT,Consumer sentiment,Sentiment,81.8,-12.886,0
-1991-05-01,UMCSENT,Consumer sentiment,Sentiment,78.3,-13.5762,0
-1991-06-01,UMCSENT,Consumer sentiment,Sentiment,82.1,-7.0215,0
-1991-07-01,UMCSENT,Consumer sentiment,Sentiment,82.9,-6.0091,0
-1991-08-01,UMCSENT,Consumer sentiment,Sentiment,82.0,7.3298,0
-1991-09-01,UMCSENT,Consumer sentiment,Sentiment,83.0,14.011,0
-1991-10-01,UMCSENT,Consumer sentiment,Sentiment,78.3,22.5352,0
-1991-11-01,UMCSENT,Consumer sentiment,Sentiment,69.1,4.697,0
-1991-12-01,UMCSENT,Consumer sentiment,Sentiment,68.2,4.1221,0
-1992-01-01,UMCSENT,Consumer sentiment,Sentiment,67.5,1.0479,0
-1992-02-01,UMCSENT,Consumer sentiment,Sentiment,68.8,-2.2727,0
-1992-03-01,UMCSENT,Consumer sentiment,Sentiment,76.0,-13.3409,0
-1992-04-01,UMCSENT,Consumer sentiment,Sentiment,77.2,-5.6235,0
-1992-05-01,UMCSENT,Consumer sentiment,Sentiment,79.2,1.1494,0
-1992-06-01,UMCSENT,Consumer sentiment,Sentiment,80.4,-2.0706,0
-1992-07-01,UMCSENT,Consumer sentiment,Sentiment,76.6,-7.5995,0
-1992-08-01,UMCSENT,Consumer sentiment,Sentiment,76.1,-7.1951,0
-1992-09-01,UMCSENT,Consumer sentiment,Sentiment,75.6,-8.9157,0
-1992-10-01,UMCSENT,Consumer sentiment,Sentiment,73.3,-6.3857,0
-1992-11-01,UMCSENT,Consumer sentiment,Sentiment,85.3,23.4443,0
-1992-12-01,UMCSENT,Consumer sentiment,Sentiment,91.0,33.4311,0
-1993-01-01,UMCSENT,Consumer sentiment,Sentiment,89.3,32.2963,0
-1993-02-01,UMCSENT,Consumer sentiment,Sentiment,86.6,25.8721,0
-1993-03-01,UMCSENT,Consumer sentiment,Sentiment,85.9,13.0263,0
-1993-04-01,UMCSENT,Consumer sentiment,Sentiment,85.6,10.8808,0
-1993-05-01,UMCSENT,Consumer sentiment,Sentiment,80.3,1.3889,0
-1993-06-01,UMCSENT,Consumer sentiment,Sentiment,81.5,1.3682,0
-1993-07-01,UMCSENT,Consumer sentiment,Sentiment,77.0,0.5222,0
-1993-08-01,UMCSENT,Consumer sentiment,Sentiment,77.3,1.5769,0
-1993-09-01,UMCSENT,Consumer sentiment,Sentiment,77.9,3.0423,0
-1993-10-01,UMCSENT,Consumer sentiment,Sentiment,82.7,12.824,0
-1993-11-01,UMCSENT,Consumer sentiment,Sentiment,81.2,-4.8066,0
-1993-12-01,UMCSENT,Consumer sentiment,Sentiment,88.2,-3.0769,0
-1994-01-01,UMCSENT,Consumer sentiment,Sentiment,94.3,5.5991,0
-1994-02-01,UMCSENT,Consumer sentiment,Sentiment,93.2,7.6212,0
-1994-03-01,UMCSENT,Consumer sentiment,Sentiment,91.5,6.5192,0
-1994-04-01,UMCSENT,Consumer sentiment,Sentiment,92.6,8.1776,0
-1994-05-01,UMCSENT,Consumer sentiment,Sentiment,92.8,15.5666,0
-1994-06-01,UMCSENT,Consumer sentiment,Sentiment,91.2,11.9018,0
-1994-07-01,UMCSENT,Consumer sentiment,Sentiment,89.0,15.5844,0
-1994-08-01,UMCSENT,Consumer sentiment,Sentiment,91.7,18.6287,0
-1994-09-01,UMCSENT,Consumer sentiment,Sentiment,91.5,17.4583,0
-1994-10-01,UMCSENT,Consumer sentiment,Sentiment,92.7,12.0919,0
-1994-11-01,UMCSENT,Consumer sentiment,Sentiment,91.6,12.8079,0
-1994-12-01,UMCSENT,Consumer sentiment,Sentiment,95.1,7.8231,0
-1995-01-01,UMCSENT,Consumer sentiment,Sentiment,97.6,3.4995,0
-1995-02-01,UMCSENT,Consumer sentiment,Sentiment,95.1,2.0386,0
-1995-03-01,UMCSENT,Consumer sentiment,Sentiment,90.3,-1.3115,0
-1995-04-01,UMCSENT,Consumer sentiment,Sentiment,92.5,-0.108,0
-1995-05-01,UMCSENT,Consumer sentiment,Sentiment,89.8,-3.2328,0
-1995-06-01,UMCSENT,Consumer sentiment,Sentiment,92.7,1.6447,0
-1995-07-01,UMCSENT,Consumer sentiment,Sentiment,94.4,6.0674,0
-1995-08-01,UMCSENT,Consumer sentiment,Sentiment,96.2,4.9073,0
-1995-09-01,UMCSENT,Consumer sentiment,Sentiment,88.9,-2.8415,0
-1995-10-01,UMCSENT,Consumer sentiment,Sentiment,90.2,-2.6969,0
-1995-11-01,UMCSENT,Consumer sentiment,Sentiment,88.2,-3.7118,0
-1995-12-01,UMCSENT,Consumer sentiment,Sentiment,91.0,-4.3113,0
-1996-01-01,UMCSENT,Consumer sentiment,Sentiment,89.3,-8.5041,0
-1996-02-01,UMCSENT,Consumer sentiment,Sentiment,88.5,-6.9401,0
-1996-03-01,UMCSENT,Consumer sentiment,Sentiment,93.7,3.7652,0
-1996-04-01,UMCSENT,Consumer sentiment,Sentiment,92.7,0.2162,0
-1996-05-01,UMCSENT,Consumer sentiment,Sentiment,89.4,-0.4454,0
-1996-06-01,UMCSENT,Consumer sentiment,Sentiment,92.4,-0.3236,0
-1996-07-01,UMCSENT,Consumer sentiment,Sentiment,94.7,0.3178,0
-1996-08-01,UMCSENT,Consumer sentiment,Sentiment,95.3,-0.9356,0
-1996-09-01,UMCSENT,Consumer sentiment,Sentiment,94.7,6.5242,0
-1996-10-01,UMCSENT,Consumer sentiment,Sentiment,96.5,6.9845,0
-1996-11-01,UMCSENT,Consumer sentiment,Sentiment,99.2,12.4717,0
-1996-12-01,UMCSENT,Consumer sentiment,Sentiment,96.9,6.4835,0
-1997-01-01,UMCSENT,Consumer sentiment,Sentiment,97.4,9.0705,0
-1997-02-01,UMCSENT,Consumer sentiment,Sentiment,99.7,12.6554,0
-1997-03-01,UMCSENT,Consumer sentiment,Sentiment,100.0,6.7236,0
-1997-04-01,UMCSENT,Consumer sentiment,Sentiment,101.4,9.3851,0
-1997-05-01,UMCSENT,Consumer sentiment,Sentiment,103.2,15.4362,0
-1997-06-01,UMCSENT,Consumer sentiment,Sentiment,104.5,13.0952,0
-1997-07-01,UMCSENT,Consumer sentiment,Sentiment,107.1,13.094,0
-1997-08-01,UMCSENT,Consumer sentiment,Sentiment,104.4,9.5488,0
-1997-09-01,UMCSENT,Consumer sentiment,Sentiment,106.0,11.9324,0
-1997-10-01,UMCSENT,Consumer sentiment,Sentiment,105.6,9.4301,0
-1997-11-01,UMCSENT,Consumer sentiment,Sentiment,107.2,8.0645,0
-1997-12-01,UMCSENT,Consumer sentiment,Sentiment,102.1,5.3664,0
-1998-01-01,UMCSENT,Consumer sentiment,Sentiment,106.6,9.4456,0
-1998-02-01,UMCSENT,Consumer sentiment,Sentiment,110.4,10.7322,0
-1998-03-01,UMCSENT,Consumer sentiment,Sentiment,106.5,6.5,0
-1998-04-01,UMCSENT,Consumer sentiment,Sentiment,108.7,7.1992,0
-1998-05-01,UMCSENT,Consumer sentiment,Sentiment,106.5,3.1977,0
-1998-06-01,UMCSENT,Consumer sentiment,Sentiment,105.6,1.0526,0
-1998-07-01,UMCSENT,Consumer sentiment,Sentiment,105.2,-1.774,0
-1998-08-01,UMCSENT,Consumer sentiment,Sentiment,104.4,0.0,0
-1998-09-01,UMCSENT,Consumer sentiment,Sentiment,100.9,-4.8113,0
-1998-10-01,UMCSENT,Consumer sentiment,Sentiment,97.4,-7.7652,0
-1998-11-01,UMCSENT,Consumer sentiment,Sentiment,102.7,-4.1978,0
-1998-12-01,UMCSENT,Consumer sentiment,Sentiment,100.5,-1.5671,0
-1999-01-01,UMCSENT,Consumer sentiment,Sentiment,103.9,-2.5328,0
-1999-02-01,UMCSENT,Consumer sentiment,Sentiment,108.1,-2.0833,0
-1999-03-01,UMCSENT,Consumer sentiment,Sentiment,105.7,-0.7512,0
-1999-04-01,UMCSENT,Consumer sentiment,Sentiment,104.6,-3.7718,0
-1999-05-01,UMCSENT,Consumer sentiment,Sentiment,106.8,0.2817,0
-1999-06-01,UMCSENT,Consumer sentiment,Sentiment,107.3,1.6098,0
-1999-07-01,UMCSENT,Consumer sentiment,Sentiment,106.0,0.7605,0
-1999-08-01,UMCSENT,Consumer sentiment,Sentiment,104.5,0.0958,0
-1999-09-01,UMCSENT,Consumer sentiment,Sentiment,107.2,6.2438,0
-1999-10-01,UMCSENT,Consumer sentiment,Sentiment,103.2,5.9548,0
-1999-11-01,UMCSENT,Consumer sentiment,Sentiment,107.2,4.3817,0
-1999-12-01,UMCSENT,Consumer sentiment,Sentiment,105.4,4.8756,0
-2000-01-01,UMCSENT,Consumer sentiment,Sentiment,112.0,7.796,0
-2000-02-01,UMCSENT,Consumer sentiment,Sentiment,111.3,2.9602,0
-2000-03-01,UMCSENT,Consumer sentiment,Sentiment,107.1,1.3245,0
-2000-04-01,UMCSENT,Consumer sentiment,Sentiment,109.2,4.3977,0
-2000-05-01,UMCSENT,Consumer sentiment,Sentiment,110.7,3.6517,0
-2000-06-01,UMCSENT,Consumer sentiment,Sentiment,106.4,-0.8388,0
-2000-07-01,UMCSENT,Consumer sentiment,Sentiment,108.3,2.1698,0
-2000-08-01,UMCSENT,Consumer sentiment,Sentiment,107.3,2.6794,0
-2000-09-01,UMCSENT,Consumer sentiment,Sentiment,106.8,-0.3731,0
-2000-10-01,UMCSENT,Consumer sentiment,Sentiment,105.8,2.5194,0
-2000-11-01,UMCSENT,Consumer sentiment,Sentiment,107.6,0.3731,0
-2000-12-01,UMCSENT,Consumer sentiment,Sentiment,98.4,-6.6414,0
-2001-01-01,UMCSENT,Consumer sentiment,Sentiment,94.7,-15.4464,0
-2001-02-01,UMCSENT,Consumer sentiment,Sentiment,90.6,-18.5984,0
-2001-03-01,UMCSENT,Consumer sentiment,Sentiment,91.5,-14.5658,0
-2001-04-01,UMCSENT,Consumer sentiment,Sentiment,88.4,-19.0476,1
-2001-05-01,UMCSENT,Consumer sentiment,Sentiment,92.0,-16.8925,1
-2001-06-01,UMCSENT,Consumer sentiment,Sentiment,92.6,-12.9699,1
-2001-07-01,UMCSENT,Consumer sentiment,Sentiment,92.4,-14.6814,1
-2001-08-01,UMCSENT,Consumer sentiment,Sentiment,91.5,-14.7251,1
-2001-09-01,UMCSENT,Consumer sentiment,Sentiment,81.8,-23.4082,1
-2001-10-01,UMCSENT,Consumer sentiment,Sentiment,82.7,-21.8336,1
-2001-11-01,UMCSENT,Consumer sentiment,Sentiment,83.9,-22.026,1
-2001-12-01,UMCSENT,Consumer sentiment,Sentiment,88.8,-9.7561,0
-2002-01-01,UMCSENT,Consumer sentiment,Sentiment,93.0,-1.7951,0
-2002-02-01,UMCSENT,Consumer sentiment,Sentiment,90.7,0.1104,0
-2002-03-01,UMCSENT,Consumer sentiment,Sentiment,95.7,4.5902,0
-2002-04-01,UMCSENT,Consumer sentiment,Sentiment,93.0,5.2036,0
-2002-05-01,UMCSENT,Consumer sentiment,Sentiment,96.9,5.3261,0
-2002-06-01,UMCSENT,Consumer sentiment,Sentiment,92.4,-0.216,0
-2002-07-01,UMCSENT,Consumer sentiment,Sentiment,88.1,-4.6537,0
-2002-08-01,UMCSENT,Consumer sentiment,Sentiment,87.6,-4.2623,0
-2002-09-01,UMCSENT,Consumer sentiment,Sentiment,86.1,5.2567,0
-2002-10-01,UMCSENT,Consumer sentiment,Sentiment,80.6,-2.5393,0
-2002-11-01,UMCSENT,Consumer sentiment,Sentiment,84.2,0.3576,0
-2002-12-01,UMCSENT,Consumer sentiment,Sentiment,86.7,-2.3649,0
-2003-01-01,UMCSENT,Consumer sentiment,Sentiment,82.4,-11.3978,0
-2003-02-01,UMCSENT,Consumer sentiment,Sentiment,79.9,-11.9074,0
-2003-03-01,UMCSENT,Consumer sentiment,Sentiment,77.6,-18.9133,0
-2003-04-01,UMCSENT,Consumer sentiment,Sentiment,86.0,-7.5269,0
-2003-05-01,UMCSENT,Consumer sentiment,Sentiment,92.1,-4.9536,0
-2003-06-01,UMCSENT,Consumer sentiment,Sentiment,89.7,-2.9221,0
-2003-07-01,UMCSENT,Consumer sentiment,Sentiment,90.9,3.1782,0
-2003-08-01,UMCSENT,Consumer sentiment,Sentiment,89.3,1.9406,0
-2003-09-01,UMCSENT,Consumer sentiment,Sentiment,87.7,1.8583,0
-2003-10-01,UMCSENT,Consumer sentiment,Sentiment,89.6,11.1663,0
-2003-11-01,UMCSENT,Consumer sentiment,Sentiment,93.7,11.2827,0
-2003-12-01,UMCSENT,Consumer sentiment,Sentiment,92.6,6.8051,0
-2004-01-01,UMCSENT,Consumer sentiment,Sentiment,103.8,25.9709,0
-2004-02-01,UMCSENT,Consumer sentiment,Sentiment,94.4,18.1477,0
-2004-03-01,UMCSENT,Consumer sentiment,Sentiment,95.8,23.4536,0
-2004-04-01,UMCSENT,Consumer sentiment,Sentiment,94.2,9.5349,0
-2004-05-01,UMCSENT,Consumer sentiment,Sentiment,90.2,-2.063,0
-2004-06-01,UMCSENT,Consumer sentiment,Sentiment,95.6,6.5775,0
-2004-07-01,UMCSENT,Consumer sentiment,Sentiment,96.7,6.3806,0
-2004-08-01,UMCSENT,Consumer sentiment,Sentiment,95.9,7.3908,0
-2004-09-01,UMCSENT,Consumer sentiment,Sentiment,94.2,7.4116,0
-2004-10-01,UMCSENT,Consumer sentiment,Sentiment,91.7,2.3438,0
-2004-11-01,UMCSENT,Consumer sentiment,Sentiment,92.8,-0.9605,0
-2004-12-01,UMCSENT,Consumer sentiment,Sentiment,97.1,4.8596,0
-2005-01-01,UMCSENT,Consumer sentiment,Sentiment,95.5,-7.9961,0
-2005-02-01,UMCSENT,Consumer sentiment,Sentiment,94.1,-0.3178,0
-2005-03-01,UMCSENT,Consumer sentiment,Sentiment,92.6,-3.3403,0
-2005-04-01,UMCSENT,Consumer sentiment,Sentiment,87.7,-6.9002,0
-2005-05-01,UMCSENT,Consumer sentiment,Sentiment,86.9,-3.6585,0
-2005-06-01,UMCSENT,Consumer sentiment,Sentiment,96.0,0.4184,0
-2005-07-01,UMCSENT,Consumer sentiment,Sentiment,96.5,-0.2068,0
-2005-08-01,UMCSENT,Consumer sentiment,Sentiment,89.1,-7.0907,0
-2005-09-01,UMCSENT,Consumer sentiment,Sentiment,76.9,-18.3652,0
-2005-10-01,UMCSENT,Consumer sentiment,Sentiment,74.2,-19.084,0
-2005-11-01,UMCSENT,Consumer sentiment,Sentiment,81.6,-12.069,0
-2005-12-01,UMCSENT,Consumer sentiment,Sentiment,91.5,-5.7673,0
-2006-01-01,UMCSENT,Consumer sentiment,Sentiment,91.2,-4.5026,0
-2006-02-01,UMCSENT,Consumer sentiment,Sentiment,86.7,-7.864,0
-2006-03-01,UMCSENT,Consumer sentiment,Sentiment,88.9,-3.9957,0
-2006-04-01,UMCSENT,Consumer sentiment,Sentiment,87.4,-0.3421,0
-2006-05-01,UMCSENT,Consumer sentiment,Sentiment,79.1,-8.9758,0
-2006-06-01,UMCSENT,Consumer sentiment,Sentiment,84.9,-11.5625,0
-2006-07-01,UMCSENT,Consumer sentiment,Sentiment,84.7,-12.228,0
-2006-08-01,UMCSENT,Consumer sentiment,Sentiment,82.0,-7.9686,0
-2006-09-01,UMCSENT,Consumer sentiment,Sentiment,85.4,11.0533,0
-2006-10-01,UMCSENT,Consumer sentiment,Sentiment,93.6,26.1456,0
-2006-11-01,UMCSENT,Consumer sentiment,Sentiment,92.1,12.8676,0
-2006-12-01,UMCSENT,Consumer sentiment,Sentiment,91.7,0.2186,0
-2007-01-01,UMCSENT,Consumer sentiment,Sentiment,96.9,6.25,0
-2007-02-01,UMCSENT,Consumer sentiment,Sentiment,91.3,5.3057,0
-2007-03-01,UMCSENT,Consumer sentiment,Sentiment,88.4,-0.5624,0
-2007-04-01,UMCSENT,Consumer sentiment,Sentiment,87.1,-0.3432,0
-2007-05-01,UMCSENT,Consumer sentiment,Sentiment,88.3,11.6308,0
-2007-06-01,UMCSENT,Consumer sentiment,Sentiment,85.3,0.4711,0
-2007-07-01,UMCSENT,Consumer sentiment,Sentiment,90.4,6.7296,0
-2007-08-01,UMCSENT,Consumer sentiment,Sentiment,83.4,1.7073,0
-2007-09-01,UMCSENT,Consumer sentiment,Sentiment,83.4,-2.3419,0
-2007-10-01,UMCSENT,Consumer sentiment,Sentiment,80.9,-13.5684,0
-2007-11-01,UMCSENT,Consumer sentiment,Sentiment,76.1,-17.3724,0
-2007-12-01,UMCSENT,Consumer sentiment,Sentiment,75.5,-17.6663,0
-2008-01-01,UMCSENT,Consumer sentiment,Sentiment,78.4,-19.0918,1
-2008-02-01,UMCSENT,Consumer sentiment,Sentiment,70.8,-22.4535,1
-2008-03-01,UMCSENT,Consumer sentiment,Sentiment,69.5,-21.3801,1
-2008-04-01,UMCSENT,Consumer sentiment,Sentiment,62.6,-28.1286,1
-2008-05-01,UMCSENT,Consumer sentiment,Sentiment,59.8,-32.2763,1
-2008-06-01,UMCSENT,Consumer sentiment,Sentiment,56.4,-33.8804,1
-2008-07-01,UMCSENT,Consumer sentiment,Sentiment,61.2,-32.3009,1
-2008-08-01,UMCSENT,Consumer sentiment,Sentiment,63.0,-24.4604,1
-2008-09-01,UMCSENT,Consumer sentiment,Sentiment,70.3,-15.7074,1
-2008-10-01,UMCSENT,Consumer sentiment,Sentiment,57.6,-28.801,1
-2008-11-01,UMCSENT,Consumer sentiment,Sentiment,55.3,-27.3325,1
-2008-12-01,UMCSENT,Consumer sentiment,Sentiment,60.1,-20.3974,1
-2009-01-01,UMCSENT,Consumer sentiment,Sentiment,61.2,-21.9388,1
-2009-02-01,UMCSENT,Consumer sentiment,Sentiment,56.3,-20.4802,1
-2009-03-01,UMCSENT,Consumer sentiment,Sentiment,57.3,-17.554,1
-2009-04-01,UMCSENT,Consumer sentiment,Sentiment,65.1,3.9936,1
-2009-05-01,UMCSENT,Consumer sentiment,Sentiment,68.7,14.8829,1
-2009-06-01,UMCSENT,Consumer sentiment,Sentiment,70.8,25.5319,1
-2009-07-01,UMCSENT,Consumer sentiment,Sentiment,66.0,7.8431,0
-2009-08-01,UMCSENT,Consumer sentiment,Sentiment,65.7,4.2857,0
-2009-09-01,UMCSENT,Consumer sentiment,Sentiment,73.5,4.5519,0
-2009-10-01,UMCSENT,Consumer sentiment,Sentiment,70.6,22.5694,0
-2009-11-01,UMCSENT,Consumer sentiment,Sentiment,67.4,21.8807,0
-2009-12-01,UMCSENT,Consumer sentiment,Sentiment,72.5,20.6323,0
-2010-01-01,UMCSENT,Consumer sentiment,Sentiment,74.4,21.5686,0
-2010-02-01,UMCSENT,Consumer sentiment,Sentiment,73.6,30.7282,0
-2010-03-01,UMCSENT,Consumer sentiment,Sentiment,73.6,28.4468,0
-2010-04-01,UMCSENT,Consumer sentiment,Sentiment,72.2,10.9063,0
-2010-05-01,UMCSENT,Consumer sentiment,Sentiment,73.6,7.1325,0
-2010-06-01,UMCSENT,Consumer sentiment,Sentiment,76.0,7.3446,0
-2010-07-01,UMCSENT,Consumer sentiment,Sentiment,67.8,2.7273,0
-2010-08-01,UMCSENT,Consumer sentiment,Sentiment,68.9,4.8706,0
-2010-09-01,UMCSENT,Consumer sentiment,Sentiment,68.2,-7.2109,0
-2010-10-01,UMCSENT,Consumer sentiment,Sentiment,67.7,-4.1076,0
-2010-11-01,UMCSENT,Consumer sentiment,Sentiment,71.6,6.2315,0
-2010-12-01,UMCSENT,Consumer sentiment,Sentiment,74.5,2.7586,0
-2011-01-01,UMCSENT,Consumer sentiment,Sentiment,74.2,-0.2688,0
-2011-02-01,UMCSENT,Consumer sentiment,Sentiment,77.5,5.2989,0
-2011-03-01,UMCSENT,Consumer sentiment,Sentiment,67.5,-8.288,0
-2011-04-01,UMCSENT,Consumer sentiment,Sentiment,69.8,-3.3241,0
-2011-05-01,UMCSENT,Consumer sentiment,Sentiment,74.3,0.9511,0
-2011-06-01,UMCSENT,Consumer sentiment,Sentiment,71.5,-5.9211,0
-2011-07-01,UMCSENT,Consumer sentiment,Sentiment,63.7,-6.0472,0
-2011-08-01,UMCSENT,Consumer sentiment,Sentiment,55.8,-19.0131,0
-2011-09-01,UMCSENT,Consumer sentiment,Sentiment,59.5,-12.7566,0
-2011-10-01,UMCSENT,Consumer sentiment,Sentiment,60.8,-10.192,0
-2011-11-01,UMCSENT,Consumer sentiment,Sentiment,63.7,-11.0335,0
-2011-12-01,UMCSENT,Consumer sentiment,Sentiment,69.9,-6.1745,0
-2012-01-01,UMCSENT,Consumer sentiment,Sentiment,75.0,1.0782,0
-2012-02-01,UMCSENT,Consumer sentiment,Sentiment,75.3,-2.8387,0
-2012-03-01,UMCSENT,Consumer sentiment,Sentiment,76.2,12.8889,0
-2012-04-01,UMCSENT,Consumer sentiment,Sentiment,76.4,9.4556,0
-2012-05-01,UMCSENT,Consumer sentiment,Sentiment,79.3,6.7295,0
-2012-06-01,UMCSENT,Consumer sentiment,Sentiment,73.2,2.3776,0
-2012-07-01,UMCSENT,Consumer sentiment,Sentiment,72.3,13.5008,0
-2012-08-01,UMCSENT,Consumer sentiment,Sentiment,74.3,33.1541,0
-2012-09-01,UMCSENT,Consumer sentiment,Sentiment,78.3,31.5966,0
-2012-10-01,UMCSENT,Consumer sentiment,Sentiment,82.6,35.8553,0
-2012-11-01,UMCSENT,Consumer sentiment,Sentiment,82.7,29.8273,0
-2012-12-01,UMCSENT,Consumer sentiment,Sentiment,72.9,4.2918,0
-2013-01-01,UMCSENT,Consumer sentiment,Sentiment,73.8,-1.6,0
-2013-02-01,UMCSENT,Consumer sentiment,Sentiment,77.6,3.0544,0
-2013-03-01,UMCSENT,Consumer sentiment,Sentiment,78.6,3.1496,0
-2013-04-01,UMCSENT,Consumer sentiment,Sentiment,76.4,0.0,0
-2013-05-01,UMCSENT,Consumer sentiment,Sentiment,84.5,6.5574,0
-2013-06-01,UMCSENT,Consumer sentiment,Sentiment,84.1,14.8907,0
-2013-07-01,UMCSENT,Consumer sentiment,Sentiment,85.1,17.704,0
-2013-08-01,UMCSENT,Consumer sentiment,Sentiment,82.1,10.498,0
-2013-09-01,UMCSENT,Consumer sentiment,Sentiment,77.5,-1.0217,0
-2013-10-01,UMCSENT,Consumer sentiment,Sentiment,73.2,-11.3801,0
-2013-11-01,UMCSENT,Consumer sentiment,Sentiment,75.1,-9.1898,0
-2013-12-01,UMCSENT,Consumer sentiment,Sentiment,82.5,13.1687,0
-2014-01-01,UMCSENT,Consumer sentiment,Sentiment,81.2,10.0271,0
-2014-02-01,UMCSENT,Consumer sentiment,Sentiment,81.6,5.1546,0
-2014-03-01,UMCSENT,Consumer sentiment,Sentiment,80.0,1.7812,0
-2014-04-01,UMCSENT,Consumer sentiment,Sentiment,84.1,10.0785,0
-2014-05-01,UMCSENT,Consumer sentiment,Sentiment,81.9,-3.0769,0
-2014-06-01,UMCSENT,Consumer sentiment,Sentiment,82.5,-1.9025,0
-2014-07-01,UMCSENT,Consumer sentiment,Sentiment,81.8,-3.8778,0
-2014-08-01,UMCSENT,Consumer sentiment,Sentiment,82.5,0.4872,0
-2014-09-01,UMCSENT,Consumer sentiment,Sentiment,84.6,9.1613,0
-2014-10-01,UMCSENT,Consumer sentiment,Sentiment,86.9,18.7158,0
-2014-11-01,UMCSENT,Consumer sentiment,Sentiment,88.8,18.2423,0
-2014-12-01,UMCSENT,Consumer sentiment,Sentiment,93.6,13.4545,0
-2015-01-01,UMCSENT,Consumer sentiment,Sentiment,98.1,20.8128,0
-2015-02-01,UMCSENT,Consumer sentiment,Sentiment,95.4,16.9118,0
-2015-03-01,UMCSENT,Consumer sentiment,Sentiment,93.0,16.25,0
-2015-04-01,UMCSENT,Consumer sentiment,Sentiment,95.9,14.0309,0
-2015-05-01,UMCSENT,Consumer sentiment,Sentiment,90.7,10.7448,0
-2015-06-01,UMCSENT,Consumer sentiment,Sentiment,96.1,16.4848,0
-2015-07-01,UMCSENT,Consumer sentiment,Sentiment,93.1,13.8142,0
-2015-08-01,UMCSENT,Consumer sentiment,Sentiment,91.9,11.3939,0
-2015-09-01,UMCSENT,Consumer sentiment,Sentiment,87.2,3.0733,0
-2015-10-01,UMCSENT,Consumer sentiment,Sentiment,90.0,3.5673,0
-2015-11-01,UMCSENT,Consumer sentiment,Sentiment,91.3,2.8153,0
-2015-12-01,UMCSENT,Consumer sentiment,Sentiment,92.6,-1.0684,0
-2016-01-01,UMCSENT,Consumer sentiment,Sentiment,92.0,-6.2181,0
-2016-02-01,UMCSENT,Consumer sentiment,Sentiment,91.7,-3.8784,0
-2016-03-01,UMCSENT,Consumer sentiment,Sentiment,91.0,-2.1505,0
-2016-04-01,UMCSENT,Consumer sentiment,Sentiment,89.0,-7.195,0
-2016-05-01,UMCSENT,Consumer sentiment,Sentiment,94.7,4.4101,0
-2016-06-01,UMCSENT,Consumer sentiment,Sentiment,93.5,-2.7055,0
-2016-07-01,UMCSENT,Consumer sentiment,Sentiment,90.0,-3.3298,0
-2016-08-01,UMCSENT,Consumer sentiment,Sentiment,89.8,-2.2851,0
-2016-09-01,UMCSENT,Consumer sentiment,Sentiment,91.2,4.5872,0
-2016-10-01,UMCSENT,Consumer sentiment,Sentiment,87.2,-3.1111,0
-2016-11-01,UMCSENT,Consumer sentiment,Sentiment,93.8,2.7382,0
-2016-12-01,UMCSENT,Consumer sentiment,Sentiment,98.2,6.0475,0
-2017-01-01,UMCSENT,Consumer sentiment,Sentiment,98.5,7.0652,0
-2017-02-01,UMCSENT,Consumer sentiment,Sentiment,96.3,5.0164,0
-2017-03-01,UMCSENT,Consumer sentiment,Sentiment,96.9,6.4835,0
-2017-04-01,UMCSENT,Consumer sentiment,Sentiment,97.0,8.9888,0
-2017-05-01,UMCSENT,Consumer sentiment,Sentiment,97.1,2.5343,0
-2017-06-01,UMCSENT,Consumer sentiment,Sentiment,95.0,1.6043,0
-2017-07-01,UMCSENT,Consumer sentiment,Sentiment,93.4,3.7778,0
-2017-08-01,UMCSENT,Consumer sentiment,Sentiment,96.8,7.7951,0
-2017-09-01,UMCSENT,Consumer sentiment,Sentiment,95.1,4.2763,0
-2017-10-01,UMCSENT,Consumer sentiment,Sentiment,100.7,15.4817,0
-2017-11-01,UMCSENT,Consumer sentiment,Sentiment,98.5,5.0107,0
-2017-12-01,UMCSENT,Consumer sentiment,Sentiment,95.9,-2.3422,0
-2018-01-01,UMCSENT,Consumer sentiment,Sentiment,95.7,-2.8426,0
-2018-02-01,UMCSENT,Consumer sentiment,Sentiment,99.7,3.5306,0
-2018-03-01,UMCSENT,Consumer sentiment,Sentiment,101.4,4.644,0
-2018-04-01,UMCSENT,Consumer sentiment,Sentiment,98.8,1.8557,0
-2018-05-01,UMCSENT,Consumer sentiment,Sentiment,98.0,0.9269,0
-2018-06-01,UMCSENT,Consumer sentiment,Sentiment,98.2,3.3684,0
-2018-07-01,UMCSENT,Consumer sentiment,Sentiment,97.9,4.818,0
-2018-08-01,UMCSENT,Consumer sentiment,Sentiment,96.2,-0.6198,0
-2018-09-01,UMCSENT,Consumer sentiment,Sentiment,100.1,5.2576,0
-2018-10-01,UMCSENT,Consumer sentiment,Sentiment,98.6,-2.0854,0
-2018-11-01,UMCSENT,Consumer sentiment,Sentiment,97.5,-1.0152,0
-2018-12-01,UMCSENT,Consumer sentiment,Sentiment,98.3,2.5026,0
-2019-01-01,UMCSENT,Consumer sentiment,Sentiment,91.2,-4.7022,0
-2019-02-01,UMCSENT,Consumer sentiment,Sentiment,93.8,-5.9178,0
-2019-03-01,UMCSENT,Consumer sentiment,Sentiment,98.4,-2.9586,0
-2019-04-01,UMCSENT,Consumer sentiment,Sentiment,97.2,-1.6194,0
-2019-05-01,UMCSENT,Consumer sentiment,Sentiment,100.0,2.0408,0
-2019-06-01,UMCSENT,Consumer sentiment,Sentiment,98.2,0.0,0
-2019-07-01,UMCSENT,Consumer sentiment,Sentiment,98.4,0.5107,0
-2019-08-01,UMCSENT,Consumer sentiment,Sentiment,89.8,-6.6528,0
-2019-09-01,UMCSENT,Consumer sentiment,Sentiment,93.2,-6.8931,0
-2019-10-01,UMCSENT,Consumer sentiment,Sentiment,95.5,-3.144,0
-2019-11-01,UMCSENT,Consumer sentiment,Sentiment,96.8,-0.7179,0
-2019-12-01,UMCSENT,Consumer sentiment,Sentiment,99.3,1.0173,0
-2020-01-01,UMCSENT,Consumer sentiment,Sentiment,99.8,9.4298,0
-2020-02-01,UMCSENT,Consumer sentiment,Sentiment,101.0,7.6759,0
-2020-03-01,UMCSENT,Consumer sentiment,Sentiment,89.1,-9.4512,1
-2020-04-01,UMCSENT,Consumer sentiment,Sentiment,71.8,-26.1317,1
-2020-05-01,UMCSENT,Consumer sentiment,Sentiment,72.3,-27.7,0
-2020-06-01,UMCSENT,Consumer sentiment,Sentiment,78.1,-20.4684,0
-2020-07-01,UMCSENT,Consumer sentiment,Sentiment,72.5,-26.3211,0
-2020-08-01,UMCSENT,Consumer sentiment,Sentiment,74.1,-17.4833,0
-2020-09-01,UMCSENT,Consumer sentiment,Sentiment,80.4,-13.7339,0
-2020-10-01,UMCSENT,Consumer sentiment,Sentiment,81.8,-14.3455,0
-2020-11-01,UMCSENT,Consumer sentiment,Sentiment,76.9,-20.5579,0
-2020-12-01,UMCSENT,Consumer sentiment,Sentiment,80.7,-18.7311,0
-2021-01-01,UMCSENT,Consumer sentiment,Sentiment,79.0,-20.8417,0
-2021-02-01,UMCSENT,Consumer sentiment,Sentiment,76.8,-23.9604,0
-2021-03-01,UMCSENT,Consumer sentiment,Sentiment,84.9,-4.7138,0
-2021-04-01,UMCSENT,Consumer sentiment,Sentiment,88.3,22.9805,0
-2021-05-01,UMCSENT,Consumer sentiment,Sentiment,82.9,14.6611,0
-2021-06-01,UMCSENT,Consumer sentiment,Sentiment,85.5,9.475,0
-2021-07-01,UMCSENT,Consumer sentiment,Sentiment,81.2,12.0,0
-2021-08-01,UMCSENT,Consumer sentiment,Sentiment,70.3,-5.1282,0
-2021-09-01,UMCSENT,Consumer sentiment,Sentiment,72.8,-9.4527,0
-2021-10-01,UMCSENT,Consumer sentiment,Sentiment,71.7,-12.3472,0
-2021-11-01,UMCSENT,Consumer sentiment,Sentiment,67.4,-12.3537,0
-2021-12-01,UMCSENT,Consumer sentiment,Sentiment,70.6,-12.5155,0
-2022-01-01,UMCSENT,Consumer sentiment,Sentiment,67.2,-14.9367,0
-2022-02-01,UMCSENT,Consumer sentiment,Sentiment,62.8,-18.2292,0
-2022-03-01,UMCSENT,Consumer sentiment,Sentiment,59.4,-30.0353,0
-2022-04-01,UMCSENT,Consumer sentiment,Sentiment,65.2,-26.1608,0
-2022-05-01,UMCSENT,Consumer sentiment,Sentiment,58.4,-29.5537,0
-2022-06-01,UMCSENT,Consumer sentiment,Sentiment,50.0,-41.5205,0
-2022-07-01,UMCSENT,Consumer sentiment,Sentiment,51.5,-36.5764,0
-2022-08-01,UMCSENT,Consumer sentiment,Sentiment,58.2,-17.2119,0
-2022-09-01,UMCSENT,Consumer sentiment,Sentiment,58.6,-19.5055,0
-2022-10-01,UMCSENT,Consumer sentiment,Sentiment,59.9,-16.4575,0
-2022-11-01,UMCSENT,Consumer sentiment,Sentiment,56.7,-15.8754,0
-2022-12-01,UMCSENT,Consumer sentiment,Sentiment,59.8,-15.2975,0
-2023-01-01,UMCSENT,Consumer sentiment,Sentiment,64.9,-3.4226,0
-2023-02-01,UMCSENT,Consumer sentiment,Sentiment,66.9,6.5287,0
-2023-03-01,UMCSENT,Consumer sentiment,Sentiment,62.0,4.3771,0
-2023-04-01,UMCSENT,Consumer sentiment,Sentiment,63.7,-2.3006,0
-2023-05-01,UMCSENT,Consumer sentiment,Sentiment,59.0,1.0274,0
-2023-06-01,UMCSENT,Consumer sentiment,Sentiment,64.2,28.4,0
-2023-07-01,UMCSENT,Consumer sentiment,Sentiment,71.5,38.835,0
-2023-08-01,UMCSENT,Consumer sentiment,Sentiment,69.4,19.244,0
-2023-09-01,UMCSENT,Consumer sentiment,Sentiment,67.8,15.6997,0
-2023-10-01,UMCSENT,Consumer sentiment,Sentiment,63.8,6.5109,0
-2023-11-01,UMCSENT,Consumer sentiment,Sentiment,61.3,8.1129,0
-2023-12-01,UMCSENT,Consumer sentiment,Sentiment,69.7,16.5552,0
-2024-01-01,UMCSENT,Consumer sentiment,Sentiment,79.0,21.7257,0
-2024-02-01,UMCSENT,Consumer sentiment,Sentiment,76.9,14.9477,0
-2024-03-01,UMCSENT,Consumer sentiment,Sentiment,79.4,28.0645,0
-2024-04-01,UMCSENT,Consumer sentiment,Sentiment,77.2,21.1931,0
-2024-05-01,UMCSENT,Consumer sentiment,Sentiment,69.1,17.1186,0
-2024-06-01,UMCSENT,Consumer sentiment,Sentiment,68.2,6.2305,0
-2024-07-01,UMCSENT,Consumer sentiment,Sentiment,66.4,-7.1329,0
-2024-08-01,UMCSENT,Consumer sentiment,Sentiment,67.9,-2.1614,0
-2024-09-01,UMCSENT,Consumer sentiment,Sentiment,70.1,3.3923,0
-2024-10-01,UMCSENT,Consumer sentiment,Sentiment,70.5,10.5016,0
-2024-11-01,UMCSENT,Consumer sentiment,Sentiment,71.8,17.1289,0
-2024-12-01,UMCSENT,Consumer sentiment,Sentiment,74.0,6.1693,0
-2025-01-01,UMCSENT,Consumer sentiment,Sentiment,71.7,-9.2405,0
-2025-02-01,UMCSENT,Consumer sentiment,Sentiment,64.7,-15.8648,0
-2025-03-01,UMCSENT,Consumer sentiment,Sentiment,57.0,-28.2116,0
-2025-04-01,UMCSENT,Consumer sentiment,Sentiment,52.2,-32.3834,0
-2025-05-01,UMCSENT,Consumer sentiment,Sentiment,52.2,-24.4573,0
-2025-06-01,UMCSENT,Consumer sentiment,Sentiment,60.7,-10.9971,0
-2025-07-01,UMCSENT,Consumer sentiment,Sentiment,61.7,-7.0783,0
-2025-08-01,UMCSENT,Consumer sentiment,Sentiment,58.2,-14.2857,0
-2025-09-01,UMCSENT,Consumer sentiment,Sentiment,55.1,-21.398,0
-2025-10-01,UMCSENT,Consumer sentiment,Sentiment,53.6,-23.9716,0
-2025-11-01,UMCSENT,Consumer sentiment,Sentiment,51.0,-28.9694,0
-2025-12-01,UMCSENT,Consumer sentiment,Sentiment,52.9,-28.5135,0
-2026-01-01,UMCSENT,Consumer sentiment,Sentiment,56.4,-21.3389,0
-2026-02-01,UMCSENT,Consumer sentiment,Sentiment,56.6,-12.5193,0
-2026-03-01,UMCSENT,Consumer sentiment,Sentiment,53.3,-6.4912,0
-2026-04-01,UMCSENT,Consumer sentiment,Sentiment,49.8,-4.5977,0
-2026-05-01,UMCSENT,Consumer sentiment,Sentiment,44.8,-14.1762,0
-2026-06-01,UMCSENT,Consumer sentiment,Sentiment,49.5,-18.4514,0
-2026-07-01,UMCSENT,Consumer sentiment,Sentiment,55.2,-10.5348,0
-2026-08-01,UMCSENT,Consumer sentiment,Sentiment,51.7,-11.1684,0
-2026-09-01,UMCSENT,Consumer sentiment,Sentiment,48.1,-12.7042,0
+1990-01-01,PCE,Consumer spending (PCE),Spending,3730.7,,0
+1990-02-01,PCE,Consumer spending (PCE),Spending,3728.2,,0
+1990-03-01,PCE,Consumer spending (PCE),Spending,3754.9,,0
+1990-04-01,PCE,Consumer spending (PCE),Spending,3770.0,,0
+1990-05-01,PCE,Consumer spending (PCE),Spending,3775.8,,0
+1990-06-01,PCE,Consumer spending (PCE),Spending,3804.5,,0
+1990-07-01,PCE,Consumer spending (PCE),Spending,3821.7,,0
+1990-08-01,PCE,Consumer spending (PCE),Spending,3848.3,,1
+1990-09-01,PCE,Consumer spending (PCE),Spending,3870.1,,1
+1990-10-01,PCE,Consumer spending (PCE),Spending,3870.6,,1
+1990-11-01,PCE,Consumer spending (PCE),Spending,3871.9,,1
+1990-12-01,PCE,Consumer spending (PCE),Spending,3861.3,,1
+1991-01-01,PCE,Consumer spending (PCE),Spending,3841.0,2.9565,1
+1991-02-01,PCE,Consumer spending (PCE),Spending,3866.7,3.7149,1
+1991-03-01,PCE,Consumer spending (PCE),Spending,3913.0,4.2105,1
+1991-04-01,PCE,Consumer spending (PCE),Spending,3907.1,3.6366,0
+1991-05-01,PCE,Consumer spending (PCE),Spending,3933.2,4.1687,0
+1991-06-01,PCE,Consumer spending (PCE),Spending,3940.5,3.5747,0
+1991-07-01,PCE,Consumer spending (PCE),Spending,3966.0,3.7758,0
+1991-08-01,PCE,Consumer spending (PCE),Spending,3969.1,3.139,0
+1991-09-01,PCE,Consumer spending (PCE),Spending,3984.7,2.9612,0
+1991-10-01,PCE,Consumer spending (PCE),Spending,3976.0,2.7231,0
+1991-11-01,PCE,Consumer spending (PCE),Spending,4003.6,3.4014,0
+1991-12-01,PCE,Consumer spending (PCE),Spending,4020.5,4.123,0
+1992-01-01,PCE,Consumer spending (PCE),Spending,4084.7,6.3447,0
+1992-02-01,PCE,Consumer spending (PCE),Spending,4099.5,6.0206,0
+1992-03-01,PCE,Consumer spending (PCE),Spending,4117.0,5.2134,0
+1992-04-01,PCE,Consumer spending (PCE),Spending,4131.5,5.7434,0
+1992-05-01,PCE,Consumer spending (PCE),Spending,4158.4,5.7256,0
+1992-06-01,PCE,Consumer spending (PCE),Spending,4177.1,6.0043,0
+1992-07-01,PCE,Consumer spending (PCE),Spending,4204.8,6.0212,0
+1992-08-01,PCE,Consumer spending (PCE),Spending,4220.9,6.344,0
+1992-09-01,PCE,Consumer spending (PCE),Spending,4255.3,6.791,0
+1992-10-01,PCE,Consumer spending (PCE),Spending,4284.7,7.7641,0
+1992-11-01,PCE,Consumer spending (PCE),Spending,4300.5,7.4158,0
+1992-12-01,PCE,Consumer spending (PCE),Spending,4336.4,7.8572,0
+1993-01-01,PCE,Consumer spending (PCE),Spending,4340.7,6.2673,0
+1993-02-01,PCE,Consumer spending (PCE),Spending,4355.3,6.2398,0
+1993-03-01,PCE,Consumer spending (PCE),Spending,4352.5,5.7202,0
+1993-04-01,PCE,Consumer spending (PCE),Spending,4393.4,6.3391,0
+1993-05-01,PCE,Consumer spending (PCE),Spending,4422.4,6.3486,0
+1993-06-01,PCE,Consumer spending (PCE),Spending,4440.0,6.2938,0
+1993-07-01,PCE,Consumer spending (PCE),Spending,4468.9,6.2809,0
+1993-08-01,PCE,Consumer spending (PCE),Spending,4481.1,6.1646,0
+1993-09-01,PCE,Consumer spending (PCE),Spending,4511.5,6.0207,0
+1993-10-01,PCE,Consumer spending (PCE),Spending,4532.8,5.7904,0
+1993-11-01,PCE,Consumer spending (PCE),Spending,4554.1,5.897,0
+1993-12-01,PCE,Consumer spending (PCE),Spending,4571.1,5.4123,0
+1994-01-01,PCE,Consumer spending (PCE),Spending,4585.1,5.6304,0
+1994-02-01,PCE,Consumer spending (PCE),Spending,4632.6,6.367,0
+1994-03-01,PCE,Consumer spending (PCE),Spending,4646.0,6.7433,0
+1994-04-01,PCE,Consumer spending (PCE),Spending,4671.1,6.3208,0
+1994-05-01,PCE,Consumer spending (PCE),Spending,4669.5,5.5875,0
+1994-06-01,PCE,Consumer spending (PCE),Spending,4708.9,6.0563,0
+1994-07-01,PCE,Consumer spending (PCE),Spending,4720.6,5.6323,0
+1994-08-01,PCE,Consumer spending (PCE),Spending,4762.6,6.2819,0
+1994-09-01,PCE,Consumer spending (PCE),Spending,4775.0,5.8406,0
+1994-10-01,PCE,Consumer spending (PCE),Spending,4812.9,6.1794,0
+1994-11-01,PCE,Consumer spending (PCE),Spending,4825.6,5.9617,0
+1994-12-01,PCE,Consumer spending (PCE),Spending,4841.6,5.9176,0
+1995-01-01,PCE,Consumer spending (PCE),Spending,4851.2,5.8036,0
+1995-02-01,PCE,Consumer spending (PCE),Spending,4850.8,4.7101,0
+1995-03-01,PCE,Consumer spending (PCE),Spending,4885.4,5.1528,0
+1995-04-01,PCE,Consumer spending (PCE),Spending,4890.2,4.6905,0
+1995-05-01,PCE,Consumer spending (PCE),Spending,4933.1,5.6451,0
+1995-06-01,PCE,Consumer spending (PCE),Spending,4977.5,5.7041,0
+1995-07-01,PCE,Consumer spending (PCE),Spending,4970.2,5.2875,0
+1995-08-01,PCE,Consumer spending (PCE),Spending,5005.3,5.096,0
+1995-09-01,PCE,Consumer spending (PCE),Spending,5020.5,5.1414,0
+1995-10-01,PCE,Consumer spending (PCE),Spending,5013.9,4.1763,0
+1995-11-01,PCE,Consumer spending (PCE),Spending,5055.6,4.7662,0
+1995-12-01,PCE,Consumer spending (PCE),Spending,5097.5,5.2854,0
+1996-01-01,PCE,Consumer spending (PCE),Spending,5085.7,4.8339,0
+1996-02-01,PCE,Consumer spending (PCE),Spending,5132.8,5.8135,0
+1996-03-01,PCE,Consumer spending (PCE),Spending,5173.3,5.8931,0
+1996-04-01,PCE,Consumer spending (PCE),Spending,5208.0,6.4987,0
+1996-05-01,PCE,Consumer spending (PCE),Spending,5223.8,5.8928,0
+1996-06-01,PCE,Consumer spending (PCE),Spending,5229.8,5.0688,0
+1996-07-01,PCE,Consumer spending (PCE),Spending,5251.9,5.6678,0
+1996-08-01,PCE,Consumer spending (PCE),Spending,5275.0,5.3883,0
+1996-09-01,PCE,Consumer spending (PCE),Spending,5296.6,5.4995,0
+1996-10-01,PCE,Consumer spending (PCE),Spending,5328.5,6.2746,0
+1996-11-01,PCE,Consumer spending (PCE),Spending,5351.2,5.847,0
+1996-12-01,PCE,Consumer spending (PCE),Spending,5378.6,5.5145,0
+1997-01-01,PCE,Consumer spending (PCE),Spending,5411.1,6.3983,0
+1997-02-01,PCE,Consumer spending (PCE),Spending,5434.0,5.8681,0
+1997-03-01,PCE,Consumer spending (PCE),Spending,5454.2,5.4298,0
+1997-04-01,PCE,Consumer spending (PCE),Spending,5459.3,4.8253,0
+1997-05-01,PCE,Consumer spending (PCE),Spending,5460.2,4.5254,0
+1997-06-01,PCE,Consumer spending (PCE),Spending,5494.2,5.0556,0
+1997-07-01,PCE,Consumer spending (PCE),Spending,5548.8,5.6532,0
+1997-08-01,PCE,Consumer spending (PCE),Spending,5587.0,5.9147,0
+1997-09-01,PCE,Consumer spending (PCE),Spending,5601.7,5.7603,0
+1997-10-01,PCE,Consumer spending (PCE),Spending,5637.7,5.8028,0
+1997-11-01,PCE,Consumer spending (PCE),Spending,5661.1,5.7912,0
+1997-12-01,PCE,Consumer spending (PCE),Spending,5692.1,5.8287,0
+1998-01-01,PCE,Consumer spending (PCE),Spending,5689.9,5.1524,0
+1998-02-01,PCE,Consumer spending (PCE),Spending,5723.8,5.3331,0
+1998-03-01,PCE,Consumer spending (PCE),Spending,5750.3,5.4288,0
+1998-04-01,PCE,Consumer spending (PCE),Spending,5788.1,6.0228,0
+1998-05-01,PCE,Consumer spending (PCE),Spending,5837.9,6.9173,0
+1998-06-01,PCE,Consumer spending (PCE),Spending,5871.7,6.8709,0
+1998-07-01,PCE,Consumer spending (PCE),Spending,5890.0,6.1491,0
+1998-08-01,PCE,Consumer spending (PCE),Spending,5925.0,6.0498,0
+1998-09-01,PCE,Consumer spending (PCE),Spending,5965.6,6.4962,0
+1998-10-01,PCE,Consumer spending (PCE),Spending,5998.8,6.4051,0
+1998-11-01,PCE,Consumer spending (PCE),Spending,6015.4,6.2585,0
+1998-12-01,PCE,Consumer spending (PCE),Spending,6070.5,6.6478,0
+1999-01-01,PCE,Consumer spending (PCE),Spending,6073.9,6.7488,0
+1999-02-01,PCE,Consumer spending (PCE),Spending,6099.2,6.5586,0
+1999-03-01,PCE,Consumer spending (PCE),Spending,6133.0,6.6553,0
+1999-04-01,PCE,Consumer spending (PCE),Spending,6199.5,7.1077,0
+1999-05-01,PCE,Consumer spending (PCE),Spending,6232.1,6.7524,0
+1999-06-01,PCE,Consumer spending (PCE),Spending,6260.3,6.6182,0
+1999-07-01,PCE,Consumer spending (PCE),Spending,6287.6,6.7504,0
+1999-08-01,PCE,Consumer spending (PCE),Spending,6331.9,6.8675,0
+1999-09-01,PCE,Consumer spending (PCE),Spending,6386.5,7.0555,0
+1999-10-01,PCE,Consumer spending (PCE),Spending,6411.4,6.878,0
+1999-11-01,PCE,Consumer spending (PCE),Spending,6448.7,7.2032,0
+1999-12-01,PCE,Consumer spending (PCE),Spending,6541.0,7.7506,0
+2000-01-01,PCE,Consumer spending (PCE),Spending,6542.9,7.7216,0
+2000-02-01,PCE,Consumer spending (PCE),Spending,6625.3,8.6257,0
+2000-03-01,PCE,Consumer spending (PCE),Spending,6686.5,9.0249,0
+2000-04-01,PCE,Consumer spending (PCE),Spending,6679.1,7.7361,0
+2000-05-01,PCE,Consumer spending (PCE),Spending,6709.7,7.6635,0
+2000-06-01,PCE,Consumer spending (PCE),Spending,6746.9,7.7728,0
+2000-07-01,PCE,Consumer spending (PCE),Spending,6768.5,7.6484,0
+2000-08-01,PCE,Consumer spending (PCE),Spending,6802.8,7.4369,0
+2000-09-01,PCE,Consumer spending (PCE),Spending,6888.6,7.8619,0
+2000-10-01,PCE,Consumer spending (PCE),Spending,6893.8,7.5241,0
+2000-11-01,PCE,Consumer spending (PCE),Spending,6909.8,7.1503,0
+2000-12-01,PCE,Consumer spending (PCE),Spending,6952.2,6.2865,0
+2001-01-01,PCE,Consumer spending (PCE),Spending,6987.4,6.7936,0
+2001-02-01,PCE,Consumer spending (PCE),Spending,7001.8,5.6828,0
+2001-03-01,PCE,Consumer spending (PCE),Spending,6996.7,4.6392,0
+2001-04-01,PCE,Consumer spending (PCE),Spending,7004.2,4.8674,1
+2001-05-01,PCE,Consumer spending (PCE),Spending,7052.8,5.1135,1
+2001-06-01,PCE,Consumer spending (PCE),Spending,7069.7,4.7844,1
+2001-07-01,PCE,Consumer spending (PCE),Spending,7082.3,4.6362,1
+2001-08-01,PCE,Consumer spending (PCE),Spending,7121.7,4.6878,1
+2001-09-01,PCE,Consumer spending (PCE),Spending,7007.0,1.7188,1
+2001-10-01,PCE,Consumer spending (PCE),Spending,7212.9,4.6288,1
+2001-11-01,PCE,Consumer spending (PCE),Spending,7182.3,3.9437,1
+2001-12-01,PCE,Consumer spending (PCE),Spending,7166.7,3.0854,0
+2002-01-01,PCE,Consumer spending (PCE),Spending,7184.6,2.8222,0
+2002-02-01,PCE,Consumer spending (PCE),Spending,7225.2,3.1906,0
+2002-03-01,PCE,Consumer spending (PCE),Spending,7243.4,3.5259,0
+2002-04-01,PCE,Consumer spending (PCE),Spending,7312.5,4.4016,0
+2002-05-01,PCE,Consumer spending (PCE),Spending,7288.9,3.3476,0
+2002-06-01,PCE,Consumer spending (PCE),Spending,7322.5,3.5758,0
+2002-07-01,PCE,Consumer spending (PCE),Spending,7387.3,4.3065,0
+2002-08-01,PCE,Consumer spending (PCE),Spending,7412.6,4.0847,0
+2002-09-01,PCE,Consumer spending (PCE),Spending,7391.5,5.4874,0
+2002-10-01,PCE,Consumer spending (PCE),Spending,7435.2,3.082,0
+2002-11-01,PCE,Consumer spending (PCE),Spending,7463.8,3.9194,0
+2002-12-01,PCE,Consumer spending (PCE),Spending,7519.9,4.9283,0
+2003-01-01,PCE,Consumer spending (PCE),Spending,7541.3,4.9648,0
+2003-02-01,PCE,Consumer spending (PCE),Spending,7548.6,4.476,0
+2003-03-01,PCE,Consumer spending (PCE),Spending,7611.5,5.0819,0
+2003-04-01,PCE,Consumer spending (PCE),Spending,7634.5,4.4034,0
+2003-05-01,PCE,Consumer spending (PCE),Spending,7650.3,4.9582,0
+2003-06-01,PCE,Consumer spending (PCE),Spending,7699.6,5.1499,0
+2003-07-01,PCE,Consumer spending (PCE),Spending,7757.0,5.0045,0
+2003-08-01,PCE,Consumer spending (PCE),Spending,7852.1,5.9291,0
+2003-09-01,PCE,Consumer spending (PCE),Spending,7853.7,6.2531,0
+2003-10-01,PCE,Consumer spending (PCE),Spending,7867.4,5.8129,0
+2003-11-01,PCE,Consumer spending (PCE),Spending,7922.6,6.147,0
+2003-12-01,PCE,Consumer spending (PCE),Spending,7950.4,5.7248,0
+2004-01-01,PCE,Consumer spending (PCE),Spending,8007.1,6.1767,0
+2004-02-01,PCE,Consumer spending (PCE),Spending,8040.4,6.5151,0
+2004-03-01,PCE,Consumer spending (PCE),Spending,8098.8,6.4022,0
+2004-04-01,PCE,Consumer spending (PCE),Spending,8107.2,6.1916,0
+2004-05-01,PCE,Consumer spending (PCE),Spending,8176.5,6.8782,0
+2004-06-01,PCE,Consumer spending (PCE),Spending,8157.6,5.9484,0
+2004-07-01,PCE,Consumer spending (PCE),Spending,8236.9,6.1867,0
+2004-08-01,PCE,Consumer spending (PCE),Spending,8271.6,5.3425,0
+2004-09-01,PCE,Consumer spending (PCE),Spending,8341.5,6.2111,0
+2004-10-01,PCE,Consumer spending (PCE),Spending,8397.1,6.7328,0
+2004-11-01,PCE,Consumer spending (PCE),Spending,8444.5,6.5875,0
+2004-12-01,PCE,Consumer spending (PCE),Spending,8504.4,6.9682,0
+2005-01-01,PCE,Consumer spending (PCE),Spending,8497.7,6.1271,0
+2005-02-01,PCE,Consumer spending (PCE),Spending,8559.1,6.4512,0
+2005-03-01,PCE,Consumer spending (PCE),Spending,8598.4,6.1688,0
+2005-04-01,PCE,Consumer spending (PCE),Spending,8678.4,7.0456,0
+2005-05-01,PCE,Consumer spending (PCE),Spending,8671.6,6.0552,0
+2005-06-01,PCE,Consumer spending (PCE),Spending,8753.4,7.3036,0
+2005-07-01,PCE,Consumer spending (PCE),Spending,8853.8,7.4895,0
+2005-08-01,PCE,Consumer spending (PCE),Spending,8850.1,6.9938,0
+2005-09-01,PCE,Consumer spending (PCE),Spending,8900.4,6.7002,0
+2005-10-01,PCE,Consumer spending (PCE),Spending,8938.5,6.4475,0
+2005-11-01,PCE,Consumer spending (PCE),Spending,8946.2,5.9411,0
+2005-12-01,PCE,Consumer spending (PCE),Spending,8981.1,5.6053,0
+2006-01-01,PCE,Consumer spending (PCE),Spending,9071.6,6.7536,0
+2006-02-01,PCE,Consumer spending (PCE),Spending,9096.0,6.2729,0
+2006-03-01,PCE,Consumer spending (PCE),Spending,9132.9,6.2163,0
+2006-04-01,PCE,Consumer spending (PCE),Spending,9191.6,5.9135,0
+2006-05-01,PCE,Consumer spending (PCE),Spending,9231.8,6.4602,0
+2006-06-01,PCE,Consumer spending (PCE),Spending,9259.6,5.7829,0
+2006-07-01,PCE,Consumer spending (PCE),Spending,9343.8,5.5343,0
+2006-08-01,PCE,Consumer spending (PCE),Spending,9342.2,5.5604,0
+2006-09-01,PCE,Consumer spending (PCE),Spending,9375.4,5.3368,0
+2006-10-01,PCE,Consumer spending (PCE),Spending,9393.6,5.0915,0
+2006-11-01,PCE,Consumer spending (PCE),Spending,9400.2,5.0748,0
+2006-12-01,PCE,Consumer spending (PCE),Spending,9488.3,5.6474,0
+2007-01-01,PCE,Consumer spending (PCE),Spending,9538.7,5.149,0
+2007-02-01,PCE,Consumer spending (PCE),Spending,9566.0,5.1671,0
+2007-03-01,PCE,Consumer spending (PCE),Spending,9611.7,5.2426,0
+2007-04-01,PCE,Consumer spending (PCE),Spending,9643.6,4.9175,0
+2007-05-01,PCE,Consumer spending (PCE),Spending,9685.8,4.9178,0
+2007-06-01,PCE,Consumer spending (PCE),Spending,9706.8,4.8296,0
+2007-07-01,PCE,Consumer spending (PCE),Spending,9751.1,4.359,0
+2007-08-01,PCE,Consumer spending (PCE),Spending,9798.9,4.8886,0
+2007-09-01,PCE,Consumer spending (PCE),Spending,9845.1,5.0099,0
+2007-10-01,PCE,Consumer spending (PCE),Spending,9882.7,5.2067,0
+2007-11-01,PCE,Consumer spending (PCE),Spending,9955.9,5.9116,0
+2007-12-01,PCE,Consumer spending (PCE),Spending,9972.8,5.1063,0
+2008-01-01,PCE,Consumer spending (PCE),Spending,9996.4,4.7983,1
+2008-02-01,PCE,Consumer spending (PCE),Spending,9981.7,4.3456,1
+2008-03-01,PCE,Consumer spending (PCE),Spending,10035.3,4.4071,1
+2008-04-01,PCE,Consumer spending (PCE),Spending,10070.3,4.4247,1
+2008-05-01,PCE,Consumer spending (PCE),Spending,10132.3,4.6098,1
+2008-06-01,PCE,Consumer spending (PCE),Spending,10187.1,4.9481,1
+2008-07-01,PCE,Consumer spending (PCE),Spending,10185.1,4.4508,1
+2008-08-01,PCE,Consumer spending (PCE),Spending,10175.7,3.8453,1
+2008-09-01,PCE,Consumer spending (PCE),Spending,10116.4,2.7557,1
+2008-10-01,PCE,Consumer spending (PCE),Spending,10034.1,1.532,1
+2008-11-01,PCE,Consumer spending (PCE),Spending,9885.2,-0.7101,1
+2008-12-01,PCE,Consumer spending (PCE),Spending,9801.5,-1.7177,1
+2009-01-01,PCE,Consumer spending (PCE),Spending,9847.2,-1.4925,1
+2009-02-01,PCE,Consumer spending (PCE),Spending,9824.5,-1.5749,1
+2009-03-01,PCE,Consumer spending (PCE),Spending,9773.2,-2.6118,1
+2009-04-01,PCE,Consumer spending (PCE),Spending,9772.5,-2.9572,1
+2009-05-01,PCE,Consumer spending (PCE),Spending,9791.6,-3.3625,1
+2009-06-01,PCE,Consumer spending (PCE),Spending,9852.4,-3.2855,1
+2009-07-01,PCE,Consumer spending (PCE),Spending,9886.3,-2.9337,0
+2009-08-01,PCE,Consumer spending (PCE),Spending,10004.1,-1.6864,0
+2009-09-01,PCE,Consumer spending (PCE),Spending,9927.8,-1.8643,0
+2009-10-01,PCE,Consumer spending (PCE),Spending,9976.7,-0.572,0
+2009-11-01,PCE,Consumer spending (PCE),Spending,9985.7,1.0167,0
+2009-12-01,PCE,Consumer spending (PCE),Spending,10052.6,2.5619,0
+2010-01-01,PCE,Consumer spending (PCE),Spending,10056.1,2.1214,0
+2010-02-01,PCE,Consumer spending (PCE),Spending,10093.4,2.737,0
+2010-03-01,PCE,Consumer spending (PCE),Spending,10156.0,3.9168,0
+2010-04-01,PCE,Consumer spending (PCE),Spending,10182.3,4.1934,0
+2010-05-01,PCE,Consumer spending (PCE),Spending,10210.8,4.2812,0
+2010-06-01,PCE,Consumer spending (PCE),Spending,10231.3,3.8458,0
+2010-07-01,PCE,Consumer spending (PCE),Spending,10268.1,3.8619,0
+2010-08-01,PCE,Consumer spending (PCE),Spending,10307.1,3.0288,0
+2010-09-01,PCE,Consumer spending (PCE),Spending,10327.1,4.022,0
+2010-10-01,PCE,Consumer spending (PCE),Spending,10386.4,4.1066,0
+2010-11-01,PCE,Consumer spending (PCE),Spending,10433.6,4.4854,0
+2010-12-01,PCE,Consumer spending (PCE),Spending,10471.0,4.1621,0
+2011-01-01,PCE,Consumer spending (PCE),Spending,10514.3,4.5564,0
+2011-02-01,PCE,Consumer spending (PCE),Spending,10540.6,4.4306,0
+2011-03-01,PCE,Consumer spending (PCE),Spending,10619.7,4.5658,0
+2011-04-01,PCE,Consumer spending (PCE),Spending,10652.1,4.6139,0
+2011-05-01,PCE,Consumer spending (PCE),Spending,10672.2,4.5187,0
+2011-06-01,PCE,Consumer spending (PCE),Spending,10694.8,4.5302,0
+2011-07-01,PCE,Consumer spending (PCE),Spending,10731.6,4.514,0
+2011-08-01,PCE,Consumer spending (PCE),Spending,10750.3,4.2999,0
+2011-09-01,PCE,Consumer spending (PCE),Spending,10783.2,4.4165,0
+2011-10-01,PCE,Consumer spending (PCE),Spending,10802.9,4.0101,0
+2011-11-01,PCE,Consumer spending (PCE),Spending,10806.8,3.5769,0
+2011-12-01,PCE,Consumer spending (PCE),Spending,10817.8,3.312,0
+2012-01-01,PCE,Consumer spending (PCE),Spending,10896.8,3.6379,0
+2012-02-01,PCE,Consumer spending (PCE),Spending,10987.2,4.237,0
+2012-03-01,PCE,Consumer spending (PCE),Spending,10993.9,3.5236,0
+2012-04-01,PCE,Consumer spending (PCE),Spending,11018.5,3.4397,0
+2012-05-01,PCE,Consumer spending (PCE),Spending,11006.8,3.1352,0
+2012-06-01,PCE,Consumer spending (PCE),Spending,10989.8,2.7583,0
+2012-07-01,PCE,Consumer spending (PCE),Spending,11016.8,2.6576,0
+2012-08-01,PCE,Consumer spending (PCE),Spending,11056.0,2.8436,0
+2012-09-01,PCE,Consumer spending (PCE),Spending,11105.3,2.9871,0
+2012-10-01,PCE,Consumer spending (PCE),Spending,11137.4,3.0964,0
+2012-11-01,PCE,Consumer spending (PCE),Spending,11178.4,3.4386,0
+2012-12-01,PCE,Consumer spending (PCE),Spending,11181.2,3.3593,0
+2013-01-01,PCE,Consumer spending (PCE),Spending,11252.4,3.2633,0
+2013-02-01,PCE,Consumer spending (PCE),Spending,11290.5,2.7605,0
+2013-03-01,PCE,Consumer spending (PCE),Spending,11290.1,2.6942,0
+2013-04-01,PCE,Consumer spending (PCE),Spending,11281.1,2.3833,0
+2013-05-01,PCE,Consumer spending (PCE),Spending,11321.6,2.8601,0
+2013-06-01,PCE,Consumer spending (PCE),Spending,11344.4,3.2266,0
+2013-07-01,PCE,Consumer spending (PCE),Spending,11372.6,3.2296,0
+2013-08-01,PCE,Consumer spending (PCE),Spending,11406.6,3.1711,0
+2013-09-01,PCE,Consumer spending (PCE),Spending,11445.9,3.067,0
+2013-10-01,PCE,Consumer spending (PCE),Spending,11498.0,3.2377,0
+2013-11-01,PCE,Consumer spending (PCE),Spending,11562.5,3.4361,0
+2013-12-01,PCE,Consumer spending (PCE),Spending,11593.2,3.6848,0
+2014-01-01,PCE,Consumer spending (PCE),Spending,11578.8,2.9007,0
+2014-02-01,PCE,Consumer spending (PCE),Spending,11636.9,3.0681,0
+2014-03-01,PCE,Consumer spending (PCE),Spending,11722.3,3.8281,0
+2014-04-01,PCE,Consumer spending (PCE),Spending,11762.3,4.2655,0
+2014-05-01,PCE,Consumer spending (PCE),Spending,11807.3,4.29,0
+2014-06-01,PCE,Consumer spending (PCE),Spending,11861.7,4.56,0
+2014-07-01,PCE,Consumer spending (PCE),Spending,11904.4,4.6762,0
+2014-08-01,PCE,Consumer spending (PCE),Spending,11983.7,5.0594,0
+2014-09-01,PCE,Consumer spending (PCE),Spending,11991.4,4.7659,0
+2014-10-01,PCE,Consumer spending (PCE),Spending,12064.7,4.9287,0
+2014-11-01,PCE,Consumer spending (PCE),Spending,12083.9,4.5094,0
+2014-12-01,PCE,Consumer spending (PCE),Spending,12096.1,4.3379,0
+2015-01-01,PCE,Consumer spending (PCE),Spending,12066.7,4.2137,0
+2015-02-01,PCE,Consumer spending (PCE),Spending,12116.6,4.1222,0
+2015-03-01,PCE,Consumer spending (PCE),Spending,12176.1,3.8713,0
+2015-04-01,PCE,Consumer spending (PCE),Spending,12209.1,3.7986,0
+2015-05-01,PCE,Consumer spending (PCE),Spending,12275.4,3.9645,0
+2015-06-01,PCE,Consumer spending (PCE),Spending,12307.9,3.7617,0
+2015-07-01,PCE,Consumer spending (PCE),Spending,12364.9,3.8683,0
+2015-08-01,PCE,Consumer spending (PCE),Spending,12396.2,3.4422,0
+2015-09-01,PCE,Consumer spending (PCE),Spending,12386.4,3.294,0
+2015-10-01,PCE,Consumer spending (PCE),Spending,12394.9,2.7369,0
+2015-11-01,PCE,Consumer spending (PCE),Spending,12423.2,2.8079,0
+2015-12-01,PCE,Consumer spending (PCE),Spending,12452.0,2.9423,0
+2016-01-01,PCE,Consumer spending (PCE),Spending,12478.0,3.4086,0
+2016-02-01,PCE,Consumer spending (PCE),Spending,12554.5,3.6141,0
+2016-03-01,PCE,Consumer spending (PCE),Spending,12537.0,2.964,0
+2016-04-01,PCE,Consumer spending (PCE),Spending,12611.5,3.2959,0
+2016-05-01,PCE,Consumer spending (PCE),Spending,12652.7,3.0736,0
+2016-06-01,PCE,Consumer spending (PCE),Spending,12731.2,3.4393,0
+2016-07-01,PCE,Consumer spending (PCE),Spending,12756.7,3.1686,0
+2016-08-01,PCE,Consumer spending (PCE),Spending,12788.1,3.1615,0
+2016-09-01,PCE,Consumer spending (PCE),Spending,12846.6,3.7154,0
+2016-10-01,PCE,Consumer spending (PCE),Spending,12867.0,3.8088,0
+2016-11-01,PCE,Consumer spending (PCE),Spending,12893.0,3.7816,0
+2016-12-01,PCE,Consumer spending (PCE),Spending,13005.9,4.4483,0
+2017-01-01,PCE,Consumer spending (PCE),Spending,13063.7,4.6939,0
+2017-02-01,PCE,Consumer spending (PCE),Spending,13088.4,4.2527,0
+2017-03-01,PCE,Consumer spending (PCE),Spending,13139.9,4.809,0
+2017-04-01,PCE,Consumer spending (PCE),Spending,13169.2,4.4222,0
+2017-05-01,PCE,Consumer spending (PCE),Spending,13171.9,4.1035,0
+2017-06-01,PCE,Consumer spending (PCE),Spending,13225.2,3.8802,0
+2017-07-01,PCE,Consumer spending (PCE),Spending,13263.3,3.9712,0
+2017-08-01,PCE,Consumer spending (PCE),Spending,13294.6,3.9607,0
+2017-09-01,PCE,Consumer spending (PCE),Spending,13417.3,4.4424,0
+2017-10-01,PCE,Consumer spending (PCE),Spending,13447.5,4.5115,0
+2017-11-01,PCE,Consumer spending (PCE),Spending,13540.6,5.0229,0
+2017-12-01,PCE,Consumer spending (PCE),Spending,13666.1,5.0762,0
+2018-01-01,PCE,Consumer spending (PCE),Spending,13703.3,4.896,0
+2018-02-01,PCE,Consumer spending (PCE),Spending,13738.7,4.9685,0
+2018-03-01,PCE,Consumer spending (PCE),Spending,13793.2,4.9719,0
+2018-04-01,PCE,Consumer spending (PCE),Spending,13838.4,5.0816,0
+2018-05-01,PCE,Consumer spending (PCE),Spending,13905.0,5.5656,0
+2018-06-01,PCE,Consumer spending (PCE),Spending,13930.4,5.3322,0
+2018-07-01,PCE,Consumer spending (PCE),Spending,13974.8,5.3644,0
+2018-08-01,PCE,Consumer spending (PCE),Spending,14014.0,5.4112,0
+2018-09-01,PCE,Consumer spending (PCE),Spending,14017.8,4.4756,0
+2018-10-01,PCE,Consumer spending (PCE),Spending,14083.1,4.7265,0
+2018-11-01,PCE,Consumer spending (PCE),Spending,14162.9,4.5958,0
+2018-12-01,PCE,Consumer spending (PCE),Spending,14051.6,2.8208,0
+2019-01-01,PCE,Consumer spending (PCE),Spending,14084.6,2.7825,0
+2019-02-01,PCE,Consumer spending (PCE),Spending,14117.4,2.7564,0
+2019-03-01,PCE,Consumer spending (PCE),Spending,14248.6,3.3016,0
+2019-04-01,PCE,Consumer spending (PCE),Spending,14290.0,3.2634,0
+2019-05-01,PCE,Consumer spending (PCE),Spending,14353.3,3.224,0
+2019-06-01,PCE,Consumer spending (PCE),Spending,14408.7,3.4335,0
+2019-07-01,PCE,Consumer spending (PCE),Spending,14496.0,3.7296,0
+2019-08-01,PCE,Consumer spending (PCE),Spending,14558.2,3.8833,0
+2019-09-01,PCE,Consumer spending (PCE),Spending,14590.6,4.0862,0
+2019-10-01,PCE,Consumer spending (PCE),Spending,14617.4,3.7939,0
+2019-11-01,PCE,Consumer spending (PCE),Spending,14711.0,3.87,0
+2019-12-01,PCE,Consumer spending (PCE),Spending,14774.8,5.1467,0
+2020-01-01,PCE,Consumer spending (PCE),Spending,14868.3,5.5642,0
+2020-02-01,PCE,Consumer spending (PCE),Spending,14828.1,5.0342,0
+2020-03-01,PCE,Consumer spending (PCE),Spending,13812.8,-3.0585,1
+2020-04-01,PCE,Consumer spending (PCE),Spending,12249.2,-14.2813,1
+2020-05-01,PCE,Consumer spending (PCE),Spending,13281.5,-7.4673,0
+2020-06-01,PCE,Consumer spending (PCE),Spending,14049.2,-2.495,0
+2020-07-01,PCE,Consumer spending (PCE),Spending,14307.2,-1.3024,0
+2020-08-01,PCE,Consumer spending (PCE),Spending,14462.2,-0.6594,0
+2020-09-01,PCE,Consumer spending (PCE),Spending,14668.1,0.5312,0
+2020-10-01,PCE,Consumer spending (PCE),Spending,14725.8,0.7416,0
+2020-11-01,PCE,Consumer spending (PCE),Spending,14701.6,-0.0639,0
+2020-12-01,PCE,Consumer spending (PCE),Spending,14822.0,0.3195,0
+2021-01-01,PCE,Consumer spending (PCE),Spending,15072.4,1.3727,0
+2021-02-01,PCE,Consumer spending (PCE),Spending,14974.1,0.9846,0
+2021-03-01,PCE,Consumer spending (PCE),Spending,15706.8,13.7119,0
+2021-04-01,PCE,Consumer spending (PCE),Spending,15913.9,29.9179,0
+2021-05-01,PCE,Consumer spending (PCE),Spending,15969.5,20.2387,0
+2021-06-01,PCE,Consumer spending (PCE),Spending,16185.5,15.2058,0
+2021-07-01,PCE,Consumer spending (PCE),Spending,16236.2,13.4827,0
+2021-08-01,PCE,Consumer spending (PCE),Spending,16404.0,13.4267,0
+2021-09-01,PCE,Consumer spending (PCE),Spending,16489.3,12.4161,0
+2021-10-01,PCE,Consumer spending (PCE),Spending,16704.6,13.4376,0
+2021-11-01,PCE,Consumer spending (PCE),Spending,16842.5,14.5624,0
+2021-12-01,PCE,Consumer spending (PCE),Spending,16879.2,13.8794,0
+2022-01-01,PCE,Consumer spending (PCE),Spending,16995.0,12.7558,0
+2022-02-01,PCE,Consumer spending (PCE),Spending,17092.7,14.1484,0
+2022-03-01,PCE,Consumer spending (PCE),Spending,17336.3,10.3745,0
+2022-04-01,PCE,Consumer spending (PCE),Spending,17481.8,9.8524,0
+2022-05-01,PCE,Consumer spending (PCE),Spending,17568.9,10.0153,0
+2022-06-01,PCE,Consumer spending (PCE),Spending,17734.6,9.5709,0
+2022-07-01,PCE,Consumer spending (PCE),Spending,17750.8,9.3285,0
+2022-08-01,PCE,Consumer spending (PCE),Spending,17877.8,8.9844,0
+2022-09-01,PCE,Consumer spending (PCE),Spending,17962.9,8.9367,0
+2022-10-01,PCE,Consumer spending (PCE),Spending,18087.9,8.281,0
+2022-11-01,PCE,Consumer spending (PCE),Spending,18075.3,7.3196,0
+2022-12-01,PCE,Consumer spending (PCE),Spending,18085.1,7.1443,0
+2023-01-01,PCE,Consumer spending (PCE),Spending,18414.8,8.3542,0
+2023-02-01,PCE,Consumer spending (PCE),Spending,18442.1,7.8946,0
+2023-03-01,PCE,Consumer spending (PCE),Spending,18483.7,6.6185,0
+2023-04-01,PCE,Consumer spending (PCE),Spending,18575.7,6.2574,0
+2023-05-01,PCE,Consumer spending (PCE),Spending,18607.8,5.9133,0
+2023-06-01,PCE,Consumer spending (PCE),Spending,18692.8,5.403,0
+2023-07-01,PCE,Consumer spending (PCE),Spending,18791.6,5.8634,0
+2023-08-01,PCE,Consumer spending (PCE),Spending,18869.0,5.5443,0
+2023-09-01,PCE,Consumer spending (PCE),Spending,18984.6,5.6878,0
+2023-10-01,PCE,Consumer spending (PCE),Spending,19060.0,5.3743,0
+2023-11-01,PCE,Consumer spending (PCE),Spending,19136.3,5.8699,0
+2023-12-01,PCE,Consumer spending (PCE),Spending,19213.0,6.2366,0
+2024-01-01,PCE,Consumer spending (PCE),Spending,19239.6,4.479,0
+2024-02-01,PCE,Consumer spending (PCE),Spending,19373.5,5.0504,0
+2024-03-01,PCE,Consumer spending (PCE),Spending,19513.7,5.5725,0
+2024-04-01,PCE,Consumer spending (PCE),Spending,19582.2,5.4184,0
+2024-05-01,PCE,Consumer spending (PCE),Spending,19689.0,5.8105,0
+2024-06-01,PCE,Consumer spending (PCE),Spending,19775.3,5.791,0
+2024-07-01,PCE,Consumer spending (PCE),Spending,19863.6,5.7047,0
+2024-08-01,PCE,Consumer spending (PCE),Spending,19909.6,5.5149,0
+2024-09-01,PCE,Consumer spending (PCE),Spending,20066.9,5.7009,0
+2024-10-01,PCE,Consumer spending (PCE),Spending,20146.1,5.6983,0
+2024-11-01,PCE,Consumer spending (PCE),Spending,20251.8,5.8292,0
+2024-12-01,PCE,Consumer spending (PCE),Spending,20458.7,6.4836,0
+2025-01-01,PCE,Consumer spending (PCE),Spending,20400.4,6.0334,0
+2025-02-01,PCE,Consumer spending (PCE),Spending,20437.9,5.4941,0
+2025-03-01,PCE,Consumer spending (PCE),Spending,20594.0,5.5361,0
+2025-04-01,PCE,Consumer spending (PCE),Spending,20654.2,5.4744,0
+2025-05-01,PCE,Consumer spending (PCE),Spending,20666.1,4.9627,0
+2025-06-01,PCE,Consumer spending (PCE),Spending,20799.4,5.1787,0
+2025-07-01,PCE,Consumer spending (PCE),Spending,20927.2,5.3545,0
+2025-08-01,PCE,Consumer spending (PCE),Spending,21029.5,5.6249,0
+2025-09-01,PCE,Consumer spending (PCE),Spending,21126.5,5.2803,0
+2025-10-01,PCE,Consumer spending (PCE),Spending,21196.4,5.2134,0
+2025-11-01,PCE,Consumer spending (PCE),Spending,21274.2,5.0484,0
+2025-12-01,PCE,Consumer spending (PCE),Spending,21336.0,4.2882,0
+2026-01-01,PCE,Consumer spending (PCE),Spending,21383.1,4.8171,0
+2026-02-01,PCE,Consumer spending (PCE),Spending,21502.0,5.2065,0
+2026-03-01,PCE,Consumer spending (PCE),Spending,21692.9,5.336,0
+2026-04-01,PCE,Consumer spending (PCE),Spending,21856.9,5.823,0
+2026-05-01,PCE,Consumer spending (PCE),Spending,22027.2,6.5861,0
+2026-06-01,PCE,Consumer spending (PCE),Spending,22095.5,6.2314,0
+2026-07-01,PCE,Consumer spending (PCE),Spending,22147.6,5.8316,0
+2026-08-01,PCE,Consumer spending (PCE),Spending,22361.2,6.3325,0
+2026-09-01,PCE,Consumer spending (PCE),Spending,22498.3,6.4933,0

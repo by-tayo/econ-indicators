@@ -75,10 +75,11 @@ describe("story claims match the data", () => {
     expect(argExtreme("GDPC1", "2019-01", "2021-12", "min")).toBe("2020-04");
   });
 
-  it("inflation chapter: CPI inflation peaks Jun 2022 (highest in the data); sentiment was a record low then", () => {
+  it("inflation chapter: CPI inflation peaks Jun 2022 (highest in the data); spending grew about 9.6% in current dollars", () => {
     expect(argExtreme("CPIAUCSL", "1990-01", "2026-09", "max", "yoy")).toBe("2022-06");
     expect(yoyAt("CPIAUCSL", "2022-06")!).toBeGreaterThan(8.9);
-    expect(argExtreme("UMCSENT", "1990-01", "2022-06", "min")).toBe("2022-06");
+    expect(yoyAt("PCE", "2022-06")!).toBeGreaterThan(9.5);
+    expect(yoyAt("PCE", "2022-06")!).toBeLessThan(9.6);
   });
 
   it("inflation chapter: deepest monthly spread is May 2023; fed funds is at the cycle top in Aug 2024; no recession dated after 2020", () => {

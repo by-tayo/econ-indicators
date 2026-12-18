@@ -40,7 +40,7 @@ SERIES = [
     ("FEDFUNDS", "Federal funds rate", "Rates", "%", "rate"),
     ("T10Y3M", "10-year minus 3-month Treasury", "Rates", "percentage points", "rate"),
     ("HOUST", "Housing starts", "Housing", "thousands of units, annual rate", "level"),
-    ("UMCSENT", "Consumer sentiment", "Sentiment", "index, 1966 Q1 = 100", "level"),
+    ("PCE", "Consumer spending (PCE)", "Spending", "billions of dollars, annual rate", "level"),
 ]
 RECESSION_ID = "USREC"   # 1 = NBER recession month, 0 = not
 

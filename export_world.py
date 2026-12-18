@@ -183,7 +183,7 @@ def build_world(obs: pd.DataFrame, summary: pd.DataFrame, rec: pd.DataFrame, gen
 MARKET_COLUMNS = ["sp_price", "sp_dividend", "gs10", "home_index", "mortgage30"]
 MARKET_SOURCES = [
     "S&P 500 prices, dividends and the 10-year Treasury yield: Robert Shiller's online data (monthly averages of daily closes).",
-    "Home prices: S&P/Case-Shiller U.S. National Home Price Index, seasonally adjusted.",
+    "Home prices: FHFA House Price Index (U.S. Federal Housing Finance Agency), national, monthly, purchase-only, seasonally adjusted.",
     "Mortgage rate: Freddie Mac Primary Mortgage Market Survey, 30-year fixed, mean of the weekly readings in each month.",
 ]
 

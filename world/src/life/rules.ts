@@ -21,7 +21,7 @@ export const BOND_YIELD_MIN = 0.005;
 // Markets (real data where it exists; the rest are labelled game rules)
 /** Intermediate Treasury fund: price moves about this many percent per point change in the 10-year yield. An approximation. */
 export const BOND_DURATION = 7;
-/** A modest home's price in January 2000. Later prices follow the Case-Shiller index. A game choice. */
+/** A modest home's price in January 2000. Later prices follow the FHFA House Price Index. A game choice. */
 export const HOME_BASE_PRICE = 100000;
 export const HOME_BASE_MONTH = "2000-01";
 /** Rent in January 2024 dollars, inside ESSENTIALS_REAL. It follows CPI, not home prices. A game choice. */
@@ -78,7 +78,7 @@ export const ARCHETYPES: Record<Archetype, ArchetypeInfo> = {
   health: { id: "health", label: "Health-care tech", blurb: "Higher pay, bigger loans, steadier work.", salary: 60000, cash: 1000, loans: 30000, layoffMult: 0.6 },
 };
 
-export const START_YEARS = Array.from({ length: 19 }, (_, i) => 1990 + i); // 1990 to 2008
+export const START_YEARS = Array.from({ length: 18 }, (_, i) => 1991 + i); // 1991 to 2008 (FHFA's monthly home price index begins in January 1991)
 export const HORIZONS = [10, 15, 20, 0] as const;
 
 export interface RuleNote {
@@ -92,7 +92,7 @@ export const RULE_NOTES: RuleNote[] = [
   { kind: "data", title: "Interest rates", text: "Cash earns 80% of the federal funds rate. Card debt costs the funds rate plus 13 points." },
   { kind: "data", title: "Stocks", text: "Stocks track the S&P 500 with its dividends reinvested, using Robert Shiller's monthly data. Prices are monthly averages, so the swings are a little smoother than the real market. No taxes or fund fees." },
   { kind: "data", title: "Bonds", text: "Bonds are a 10-year Treasury fund. They earn the real 10-year yield, and their price falls when that yield rises (about 7% for each point), so 1994 and 2022 hurt." },
-  { kind: "data", title: "Home prices and mortgages", text: "A home's price follows the Case-Shiller national index. Your mortgage is a 30-year fixed loan at Freddie Mac's average rate for the month you buy." },
+  { kind: "data", title: "Home prices and mortgages", text: "A home's price follows the FHFA national House Price Index (U.S. government data). Your mortgage is a 30-year fixed loan at Freddie Mac's average rate for the month you buy." },
   { kind: "data", title: "Layoffs", text: "Your monthly chance rises with the unemployment rate and with jobless claims, scaled by how exposed your line of work is." },
   { kind: "data", title: "Job search", text: "The higher the unemployment rate, the longer finding work takes." },
   { kind: "data", title: "Raises", text: "Each January you get a cost-of-living raise from CPI inflation, plus a random merit raise that disappears during recessions and shrinks when unemployment is high." },

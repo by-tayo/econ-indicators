@@ -119,7 +119,7 @@ export const CHAPTERS: Chapter[] = [
         month: "2022-06",
         focus: "market",
         select: "CPIAUCSL",
-        text: "Inflation reaches {p:CPIAUCSL} year over year, the highest in this data. Price boards glow red. Consumer sentiment is {v:UMCSENT}, the lowest it had been in this data up to that month.",
+        text: "Inflation reaches {p:CPIAUCSL} year over year, the highest in this data. Price boards glow red. Consumer spending runs at {v:PCE}, up {p:PCE} from a year earlier in current dollars, so much of that growth is higher prices.",
       },
       {
         month: "2023-05",
@@ -136,7 +136,7 @@ export const CHAPTERS: Chapter[] = [
       {
         month: "2026-09",
         focus: "overview",
-        text: "The latest complete month. Sentiment is {v:UMCSENT}, unemployment {v:UNRATE}, inflation {p:CPIAUCSL}, and the spread {v:T10Y3M}. This is a description of the past, not a forecast.",
+        text: "The latest complete month. Consumer spending is {v:PCE}, unemployment {v:UNRATE}, inflation {p:CPIAUCSL}, and the spread {v:T10Y3M}. This is a description of the past, not a forecast.",
       },
     ],
   },

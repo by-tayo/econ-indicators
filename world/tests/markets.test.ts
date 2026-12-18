@@ -59,25 +59,26 @@ describe("the market data in the world", () => {
     expect(world.markets!.sp_price).toHaveLength(world.months.length);
     expect(world.markets!.sources.length).toBe(3);
   });
-  it("matches the values checked against FRED and an independent monthly table", () => {
+  it("matches the values checked against FHFA's file, FRED and an independent monthly table", () => {
     const mk = E.markets!;
     expect(mk.sp(E.monthIndex("2009-03"))).toBeCloseTo(757.13, 2);
     expect(mk.sp(E.monthIndex("2007-10"))).toBeCloseTo(1539.66, 2);
-    expect(mk.home(E.monthIndex("2006-07"))).toBeCloseTo(184.608, 3);
-    expect(mk.home(E.monthIndex("2026-09"))).toBeCloseTo(335.754, 3);
-    expect(mk.gs10(E.monthIndex("1990-01"))).toBeCloseTo(8.21, 2);
+    expect(mk.home(E.monthIndex("1991-01"))).toBe(100); // FHFA: seasonally adjusted, January 1991 = 100
+    expect(mk.home(E.monthIndex("2006-07"))).toBeCloseTo(221.2, 2); // values as published in FHFA's hpi_master.csv
+    expect(mk.home(E.monthIndex("2026-09"))).toBeCloseTo(444.44, 2);
+    expect(mk.gs10(E.monthIndex("2009-03"))).toBeCloseTo(2.82, 2);
     expect(mk.mortgage(E.monthIndex("2009-03"))).toBeGreaterThan(4.9);
     expect(mk.mortgage(E.monthIndex("2009-03"))).toBeLessThan(5.1);
   });
   it("covers every month the game can reach, with no gaps", () => {
     const mk = E.markets!;
-    for (let i = 0; i <= E.lastIndex; i++) for (const v of [mk.sp(i), mk.home(i), mk.gs10(i), mk.mortgage(i)]) expect(Number.isFinite(v) && v > 0).toBe(true);
+    for (let i = E.monthIndex("1991-01"); i <= E.lastIndex; i++) for (const v of [mk.sp(i), mk.home(i), mk.gs10(i), mk.mortgage(i)]) expect(Number.isFinite(v) && v > 0).toBe(true);
   });
   it("the game home is $100,000 in January 2000 and follows the index", () => {
     expect(homeValueAt(E, E.monthIndex("2000-01"))).toBeCloseTo(HOME_BASE_PRICE, 0);
     const a = homeValueAt(E, E.monthIndex("2006-07"));
     const b = homeValueAt(E, E.monthIndex("2012-02"));
-    expect(b / a).toBeCloseTo(133.987 / 184.608, 3);
+    expect(b / a).toBeCloseTo(178.16 / 221.2, 3);
   });
   it("the S&P total return reproduces the known shape of the 2007 to 2009 crash", () => {
     const mk = E.markets!;
@@ -356,10 +357,11 @@ describe("whole runs on the real history", () => {
     expect(trough.stocks).toBeLessThan(peakStocks * 0.85);
     expect(marketDrawdown(s.life, E)!.drop).toBeGreaterThan(0.4);
   });
-  it("a buyer at the 2006 top is underwater by 2012, in the real data", () => {
+  it("a buyer at the 2006 top is down about a fifth by 2012, in FHFA's purchase-only index", () => {
     const buy = homeValueAt(E, E.monthIndex("2006-07"));
     const later = homeValueAt(E, E.monthIndex("2012-02"));
-    expect(later / buy).toBeLessThan(0.75);
+    expect(later / buy).toBeLessThan(0.85);
+    expect(later / buy).toBeGreaterThan(0.75);
   });
 });
 

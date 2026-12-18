@@ -7,8 +7,9 @@ Sources (see data/MARKETS_SOURCES.md for attribution and caveats):
 
     S&P 500 price, dividends, 10-year Treasury yield   Robert Shiller's online data, via the open
                                                        "datasets/s-and-p-500" mirror on GitHub
-    Home prices                                        S&P/Case-Shiller U.S. National Home Price Index, via
-                                                       the open "datasets/house-prices-us" mirror
+    Home prices                                        FHFA House Price Index (U.S. Federal Housing Finance
+                                                       Agency): monthly, purchase-only, seasonally adjusted,
+                                                       United States. Downloaded from fhfa.gov.
     30-year mortgage rate                              Freddie Mac Primary Mortgage Market Survey (weekly),
                                                        via the open "datasets/us-mortgage-rates" mirror
 
@@ -18,7 +19,7 @@ Output columns (one row per month, first of the month):
     sp_price      S&P 500, average of the month's daily closes (a price index, no dividends)
     sp_dividend   dividends per index share, annual rate (Shiller's monthly series)
     gs10          10-year Treasury yield, percent
-    home_index    Case-Shiller national index, seasonally adjusted, Jan 2000 = 100
+    home_index    FHFA House Price Index, U.S., purchase-only, seasonally adjusted, Jan 1991 = 100
     mortgage30    30-year fixed mortgage rate, percent, mean of that month's weekly readings
 
 Nothing is written if any source is missing, malformed, or leaves a gap in the months requested.
@@ -35,10 +36,10 @@ ROOT = Path(__file__).resolve().parent
 RAW = "https://raw.githubusercontent.com/datasets"
 URLS = {
     "shiller": f"{RAW}/s-and-p-500/main/data/data.csv",
-    "homes": f"{RAW}/house-prices-us/master/data/national-month.csv",
+    "homes": "https://www.fhfa.gov/hpi/download/monthly/hpi_master.csv",
     "mortgage": f"{RAW}/us-mortgage-rates/main/data/mortgage-rates-weekly.csv",
 }
-START = "1990-01"
+START = "1991-01"   # the FHFA monthly index begins in January 1991
 COLUMNS = ["sp_price", "sp_dividend", "gs10", "home_index", "mortgage30"]
 
 
@@ -84,11 +85,19 @@ def parse_shiller(text: str) -> pd.DataFrame:
 
 
 def parse_homes(text: str) -> pd.DataFrame:
-    df = pd.read_csv(io.StringIO(text))
-    need(df, ["Date", "National-US-SA"], "home price")
-    out = pd.DataFrame({"home_index": pd.to_numeric(df["National-US-SA"], errors="coerce")})
-    out.index = monthly_index(df["Date"])
-    return out[~out.index.isna()]
+    """FHFA's master file holds many indexes. Keep the national, monthly, purchase-only, seasonally adjusted one."""
+    df = pd.read_csv(io.StringIO(text), dtype=str)
+    need(df, ["hpi_type", "hpi_flavor", "frequency", "place_id", "yr", "period", "index_sa"], "home price")
+    pick = df[(df["hpi_type"] == "traditional") & (df["hpi_flavor"] == "purchase-only")
+              & (df["frequency"] == "monthly") & (df["place_id"] == "USA")]
+    if pick.empty:
+        raise MarketsError("The home price file has no national monthly purchase-only index. Its format may have changed.")
+    year = pd.to_numeric(pick["yr"], errors="coerce")
+    month = pd.to_numeric(pick["period"], errors="coerce")
+    ok = year.notna() & month.between(1, 12)
+    index = pd.to_datetime({"year": year[ok].astype(int), "month": month[ok].astype(int), "day": 1})
+    out = pd.DataFrame({"home_index": pd.to_numeric(pick.loc[ok, "index_sa"], errors="coerce").to_numpy()}, index=pd.DatetimeIndex(index))
+    return out.sort_index()
 
 
 def parse_mortgage(text: str) -> pd.DataFrame:
@@ -138,7 +147,7 @@ def write_csv(path: Path, df: pd.DataFrame) -> None:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Build data/markets.csv for the Time Machine game.")
     ap.add_argument("--out", default=str(ROOT / "data" / "markets.csv"))
-    ap.add_argument("--start", default=START, help="first month, YYYY-MM (default 1990-01)")
+    ap.add_argument("--start", default=START, help="first month, YYYY-MM (default 1991-01)")
     ap.add_argument("--through", default=None, help="last month, YYYY-MM (default: last month with every column)")
     for name in URLS:
         ap.add_argument(f"--{name}", default=None, help=f"local copy of the {name} CSV instead of downloading")
