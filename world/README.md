@@ -4,6 +4,8 @@ A browser-based 3D city built from the FRED data in `../data/`. Scrub a timeline
 
 It is an interpretation of the data, not a forecast, and not a model of cause and effect.
 
+![Explore mode in September 2026. The federal funds rate is selected, and the panel shows the real value, a ten-year chart and the FRED source.](docs/screenshots/explore-sept-2026.jpg)
+
 ## What the city shows
 
 | Indicator | District | In the city |
@@ -91,3 +93,15 @@ A fourth mode: you are 22, pick a start year from 1990 to 2008, and live your mo
 - **Compared with a calm default.** The review shows your path against the same seed on the default plan.
 - **Real markets.** Stocks follow the S&P 500 with dividends, bonds follow the 10-year Treasury yield and lose value when it rises, homes follow the Case-Shiller index, and mortgages use Freddie Mac's rate for the month you buy. Sources, checks and licensing are in `data/MARKETS_SOURCES.md`.
 - **Limits.** Stock prices are monthly averages, so swings are smoother than the real market; there are no taxes or fund fees; owning a home has no tax break and no happiness bonus. `docs/VISION.md` lists all of them and the balance results.
+
+![Time Machine at the start of a run: age 22, January 1995, a $14,579 student loan and a plan with sliders for saving, bonds and stocks.](docs/screenshots/time-machine-start-1995.jpg)
+
+*The start of a run. The plan sliders set how much of your pay you set aside and how it is split between bonds and stocks. The Housing box shows a home price and mortgage rate from the real data, and "Buy a home" stays off until you have the down payment.*
+
+![Time Machine event: "You have been laid off" in March 1995, with three choices and the real unemployment rate and benefit amount.](docs/screenshots/time-machine-layoff-1995.jpg)
+
+*Events pause the run and ask for a decision. This one uses the real unemployment rate for the month.*
+
+![Time Machine annual review in December 1995: back at work, card debt paid off, with a choice between the standard raise and asking for more.](docs/screenshots/time-machine-annual-review-1995.jpg)
+
+*Later in the same run: back at work with the card debt paid off, facing the annual review.*
