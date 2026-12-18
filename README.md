@@ -177,13 +177,27 @@ requirements.txt     dependencies
 
 ## Data and limits
 
-All data is public and comes from FRED (series IDs in the table above, recession flag from NBER USREC). Values are as published when the pipeline last ran (2026-10-30 for the numbers in this README). To refresh them, run `python fetch_data.py` again. FRED revises some series, so numbers can change slightly between runs. The Time Machine game also uses `data/markets.csv` (S&P 500 and 10-year yield from Robert Shiller's data, the FHFA House Price Index, and Freddie Mac's mortgage survey); see `data/MARKETS_SOURCES.md` for sources, checks and attribution. The FRED series come from U.S. government agencies. FRED tags the ones checked so far (unemployment rate, payrolls, CPI, real GDP, consumer spending) "Public Domain: Citation Requested", and tags the recession flag "Copyrighted: citation required". Credit goes to FRED and each publisher; Shiller and Freddie Mac ask for attribution. This is a portfolio project for learning and illustration, not investment advice.
+All data is public and comes from FRED (series IDs in the table above, recession flag from NBER USREC). Values are as published when the pipeline last ran (2026-10-30 for the numbers in this README). To refresh them, run `python fetch_data.py` again. FRED revises some series, so numbers can change slightly between runs. The Time Machine game also uses `data/markets.csv` (S&P 500 and 10-year yield from Robert Shiller's data, the FHFA House Price Index, and Freddie Mac's mortgage survey); see `data/MARKETS_SOURCES.md` for sources, checks and attribution. The FRED series come from U.S. government agencies. On FRED, nine of the ten series are tagged "Public Domain: Citation Requested"; the yield spread and the recession flag are tagged "Copyrighted: Citation Required", which asks for credit, not permission. Credits are listed below. Shiller and Freddie Mac ask for attribution. This is a portfolio project for learning and illustration, not investment advice.
+
+## Data credits
+
+Retrieved from FRED, Federal Reserve Bank of St. Louis (fred.stlouisfed.org). Original publishers:
+
+- **U.S. Bureau of Labor Statistics:** unemployment rate (UNRATE), nonfarm payrolls (PAYEMS), consumer price index (CPIAUCSL).
+- **U.S. Bureau of Economic Analysis:** real GDP (GDPC1), personal consumption expenditures (PCE).
+- **U.S. Employment and Training Administration:** initial jobless claims (ICSA).
+- **Board of Governors of the Federal Reserve System:** industrial production (INDPRO), federal funds effective rate (FEDFUNDS).
+- **U.S. Census Bureau and U.S. Department of Housing and Urban Development:** housing starts (HOUST).
+- **Federal Reserve Bank of St. Louis (FRED), from U.S. Treasury yields:** 10-year minus 3-month Treasury spread (T10Y3M).
+- **National Bureau of Economic Research:** recession indicator (USREC).
+- **U.S. Federal Housing Finance Agency:** House Price Index (FHFA).
+- **Robert Shiller:** S&P 500 and 10-year yield history. **Freddie Mac:** Primary Mortgage Market Survey. Both are used with attribution; see `data/MARKETS_SOURCES.md`.
 
 ## Roadmap
 
 These are planned, not built yet. The order is deliberate: get a playable build in front of people first, then improve it with what they tell me.
 
-1. **A public, playable build (on hold).** Publish the 3D world on GitHub Pages and put a "Play the game" link at the top of this README. The two copyrighted series have already been replaced. Before hosting, finish the terms check on the remaining series (jobless claims, industrial production, federal funds rate, yield spread and housing starts) and keep credit lines on the page.
+1. **A public, playable build (on hold).** Publish the 3D world on GitHub Pages and put a "Play the game" link at the top of this README. The two copyrighted series have already been replaced. The terms check is done (all series are credit-only, see Data credits). Keep the credit lines on the hosted page.
 2. **A polished Time Machine.** A short tutorial, a clear goal, useful feedback after each choice and a more satisfying ending. Then watch a few people play without instructions, and record what confused them and what I changed.
 3. **A browser-level test.** An automated test that starts a run, makes a choice and reaches the review screen, alongside the existing unit tests. Also document load time and frame rate on named devices.
 4. **A stronger research case.** Direct source links with dates and versions, a worked example of one calculation, and sensitivity tests that show how changing a game assumption changes outcomes. The documentation will also say plainly that revised historical data is not always what people knew at the time.
